@@ -1,0 +1,8 @@
+{
+  "cases": 34,
+  "passed": 34,
+  "failed": 0,
+  "late_threshold_minutes": 10,
+  "line_grace_minutes": 5.0,
+  "run_at": "2026-11-28T13:43:41"
+}

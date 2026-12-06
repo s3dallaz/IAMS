@@ -1,0 +1,90 @@
+{
+  "full": {
+    "attacks": 6,
+    "attacks_marked": 0,
+    "genuine": 20,
+    "genuine_marked": 19,
+    "genuine_mean_time_to_mark_s": 3.35,
+    "attacks_marked_by_kind": {
+      "phone_photo": 0,
+      "phone_video": 0,
+      "printed_photo": 0
+    }
+  },
+  "no_blink_headturn": {
+    "attacks": 6,
+    "attacks_marked": 0,
+    "genuine": 20,
+    "genuine_marked": 19,
+    "genuine_mean_time_to_mark_s": 0.99,
+    "attacks_marked_by_kind": {
+      "phone_photo": 0,
+      "phone_video": 0,
+      "printed_photo": 0
+    }
+  },
+  "no_minifasnet": {
+    "attacks": 6,
+    "attacks_marked": 1,
+    "genuine": 20,
+    "genuine_marked": 19,
+    "genuine_mean_time_to_mark_s": 3.35,
+    "attacks_marked_by_kind": {
+      "phone_photo": 0,
+      "phone_video": 1,
+      "printed_photo": 0
+    }
+  },
+  "no_screen_detector": {
+    "attacks": 6,
+    "attacks_marked": 0,
+    "genuine": 20,
+    "genuine_marked": 19,
+    "genuine_mean_time_to_mark_s": 3.35,
+    "attacks_marked_by_kind": {
+      "phone_photo": 0,
+      "phone_video": 0,
+      "printed_photo": 0
+    }
+  },
+  "no_margin": {
+    "attacks": 6,
+    "attacks_marked": 0,
+    "genuine": 20,
+    "genuine_marked": 20,
+    "genuine_mean_time_to_mark_s": 2.97,
+    "attacks_marked_by_kind": {
+      "phone_photo": 0,
+      "phone_video": 0,
+      "printed_photo": 0
+    }
+  },
+  "no_spoof_checks": {
+    "attacks": 6,
+    "attacks_marked": 1,
+    "genuine": 20,
+    "genuine_marked": 19,
+    "genuine_mean_time_to_mark_s": 3.35,
+    "attacks_marked_by_kind": {
+      "phone_photo": 0,
+      "phone_video": 1,
+      "printed_photo": 0
+    }
+  },
+  "recognition_only": {
+    "attacks": 6,
+    "attacks_marked": 5,
+    "genuine": 20,
+    "genuine_marked": 20,
+    "genuine_mean_time_to_mark_s": 0.2,
+    "attacks_marked_by_kind": {
+      "phone_photo": 3,
+      "phone_video": 1,
+      "printed_photo": 1
+    }
+  },
+  "replay_vs_live_agreement": {
+    "agree": 25,
+    "compared": 26
+  }
+}

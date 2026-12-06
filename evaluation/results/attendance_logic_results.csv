@@ -1,0 +1,35 @@
+group,case,expected,actual,pass
+status,marked 09:58 (before start),present,present,True
+status,marked 10:00:00 (at start),present,present,True
+status,marked 10:09:59 (1 s before late time),present,present,True
+status,marked 10:10:00 (exactly at late time),late,late,True
+status,marked 10:25:00,late,late,True
+arrival,"first seen 10:09:30, liveness done 10:10:20",present,present,True
+arrival,arrival later than mark is ignored (10:12 vs 10:05),present,present,True
+line,"line began 10:08, reached camera 10:13 (grace 5 min)",present,present,True
+line,"line began 10:08, reached camera 10:16 (past grace)",late,late,True
+line,line began 10:11 (after late time),late,late,True
+refusal,second mark of the same student,DuplicateAttendanceError,DuplicateAttendanceError,True
+refusal,student that does not exist,InvalidAttendanceDataError,InvalidAttendanceDataError,True
+refusal,mark in a session that has not started,SessionNotAcceptingAttendanceError,SessionNotAcceptingAttendanceError,True
+absent,roster: present (6 of the 10 marked),6,6,True
+absent,roster: late (4 of the 10 marked),4,4,True
+absent,roster: absent = 20 listed - 10 marked,10,10,True
+absent,student added to the list after the start is not absent,10,10,True
+spot check,"10 due, 8 seen -> flagged left early",2,2,True
+spot check,flagged students still count as attended,10,10,True
+spot check,camera off the whole check -> not counted,,,True
+spot check,the void check flags nobody,2,2,True
+spot check,a cancelled check flags nobody,2,2,True
+spot check,second check while one is open is refused,CheckError,CheckError,True
+check-out,student arriving 11:00 is late,late,late,True
+check-out,students due at check-out (10 + late arrival),11,11,True
+check-out,newly flagged (8 and 9 were flagged already),1,1,True
+check-out,total left early in the session,3,3,True
+check-out,check statuses: spot / camera-off / cancelled / check-out,done/void/void/done,done/void/void/done,True
+manual,camera mark at 08:30 is late,late,late,True
+manual,late -> present by hand,present,present,True
+manual,absent -> late by hand (camera missed the student),late,late,True
+manual,present -> absent by hand removes the record,False,False,True
+manual,roster after corrections: present/late/absent,1/1/18,1/1/18,True
+manual,corrections written to the activity log (3 changes),True,True,True

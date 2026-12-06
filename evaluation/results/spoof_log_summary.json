@@ -1,0 +1,56 @@
+{
+  "log_first_line_date": "2026-10-04",
+  "spoof_lines_total": 1246,
+  "spoof_lines_from_tests_dropped": 1146,
+  "spoof_lines_live": 100,
+  "live_date_range": [
+    "2026-10-18 08:16:17",
+    "2026-11-05 12:56:17"
+  ],
+  "attempts": 50,
+  "gap_seconds": 15,
+  "live_sessions_with_attempts": 16,
+  "days_with_attempts": 10,
+  "by_type": {
+    "TV / laptop screen detected": 8,
+    "phone detected": 4,
+    "photo/screen frames (MiniFASNet)": 38
+  },
+  "by_identity": {
+    "enrolled student": 39,
+    "Unknown": 9,
+    "not logged": 2
+  },
+  "type_x_identity": {
+    "TV / laptop screen detected": {
+      "enrolled student": 7,
+      "Unknown": 0,
+      "not logged": 1
+    },
+    "phone detected": {
+      "enrolled student": 2,
+      "Unknown": 1,
+      "not logged": 1
+    },
+    "photo/screen frames (MiniFASNet)": {
+      "enrolled student": 30,
+      "Unknown": 8,
+      "not logged": 0
+    }
+  },
+  "attempts_with_recheck_passed": 17,
+  "attempts_followed_by_a_mark_within_30s": 1,
+  "marks_after_by_type": {
+    "TV / laptop screen detected": 0,
+    "phone detected": 0,
+    "photo/screen frames (MiniFASNet)": 1
+  },
+  "marks_after_and_recheck_passed": 1,
+  "gap_sensitivity": {
+    "5": 67,
+    "10": 55,
+    "15": 50,
+    "30": 38,
+    "60": 30
+  }
+}

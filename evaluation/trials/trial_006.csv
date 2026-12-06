@@ -1,0 +1,176 @@
+t,faces,multiple,identity,recognised,distance,liveness,blinks,blinks_needed,challenge,challenge_state,spoof_score,marked,reason
+0.0,1,False,1,True,0.591,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+0.041,1,False,1,True,0.591,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+0.059,1,False,1,True,0.591,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+0.119,1,False,1,True,0.591,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+0.143,1,False,1,True,0.591,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+0.168,1,False,1,True,0.591,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+0.186,1,False,1,True,0.591,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+0.204,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.251,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.314,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.342,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.378,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.396,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.456,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.473,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.521,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.547,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.573,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.593,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.61,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.652,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.715,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.737,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.807,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.825,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.91,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.928,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.96,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+0.986,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.004,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.054,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.117,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.134,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.194,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.213,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.259,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.277,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.295,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.322,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.34,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.387,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.404,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.454,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.516,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.533,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.594,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.612,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.656,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.675,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.721,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.739,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.787,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.804,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.851,1,False,1,True,0.5991,unknown,0,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.931,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.949,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+1.994,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.014,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.031,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.059,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.076,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.124,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.142,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.192,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.211,1,False,1,True,0.5991,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.251,1,False,1,True,0.7114,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.331,1,False,1,True,0.7114,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.348,1,False,1,True,0.7114,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.395,1,False,1,True,0.7114,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.415,1,False,1,True,0.7114,unknown,1,2,turn_right,active,1.0,False,Liveness verification pending / not confirmed
+2.432,1,False,1,True,0.7114,unknown,1,2,turn_right,completed,1.0,False,Liveness verification pending / not confirmed
+2.456,1,False,1,True,0.7114,unknown,1,2,turn_right,completed,1.0,False,Liveness verification pending / not confirmed
+2.475,1,False,1,True,0.7114,unknown,1,2,turn_right,completed,1.0,False,Liveness verification pending / not confirmed
+2.521,1,False,1,True,0.7114,unknown,1,2,turn_right,completed,1.0,False,Liveness verification pending / not confirmed
+2.538,1,False,1,True,0.7114,unknown,1,2,turn_right,completed,1.0,False,Liveness verification pending / not confirmed
+2.587,1,False,1,True,0.7114,unknown,2,2,turn_right,completed,1.0,False,Liveness verification pending / not confirmed
+2.604,1,False,1,True,0.7114,unknown,2,2,turn_right,completed,1.0,False,Liveness verification pending / not confirmed
+2.663,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Identity re-check before marking failed - verifying again
+2.73,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Identity re-check before marking failed - verifying again
+2.748,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Identity re-check before marking failed - verifying again
+2.777,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Identity re-check before marking failed - verifying again
+2.802,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Identity re-check before marking failed - verifying again
+2.82,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Identity re-check before marking failed - verifying again
+2.856,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+2.874,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+2.921,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+2.94,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+2.987,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.004,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.063,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.128,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.146,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.164,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.197,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.216,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.256,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.275,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.321,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.339,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.403,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.422,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.463,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.482,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.53,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.547,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.597,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.616,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.657,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.675,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.719,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.736,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.803,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.821,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.866,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.883,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.934,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+3.953,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.003,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.021,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.058,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.076,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.123,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.141,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.203,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.221,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.263,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.282,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.331,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.35,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.407,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.425,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.456,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.474,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.536,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.554,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.609,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.626,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.667,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.685,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.732,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.751,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.805,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.829,1,False,Unknown,False,,live,2,2,turn_right,completed,1.0,False,Unknown person - not enrolled
+4.859,1,False,Unknown,False,,live,0,2,none,inactive,1.0,False,Unknown person - not enrolled
+4.876,1,False,1,True,0.6244,live,2,2,turn_right,completed,,True,Attendance marked successfully (present)
+4.937,1,False,1,True,0.6244,live,2,2,turn_right,completed,,True,Attendance marked successfully (present)
+4.955,1,False,1,True,0.6244,live,2,2,turn_right,completed,,True,Attendance marked successfully (present)
+5.014,1,False,1,True,0.6244,live,2,2,turn_right,completed,,True,Attendance marked successfully (present)
+5.033,1,False,1,True,0.6244,live,2,2,turn_right,completed,,True,Attendance marked successfully (present)
+5.063,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.081,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.131,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.148,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.196,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.223,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.272,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.291,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.337,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.355,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.414,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.434,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.464,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.485,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.53,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.548,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.594,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.624,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.674,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.692,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.738,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.755,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.805,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.833,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.863,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session
+5.882,1,False,1,True,0.6244,unknown,0,2,turn_right,active,1.0,False,Attendance already recorded for this session

@@ -1,0 +1,27 @@
+trial,kind,who,seed,started_at,session_id,duration_s,frames,camera_fps,t_first_face_s,t_first_recognised_s,t_liveness_passed_s,t_marked_s,marked,marked_identity,recognised_identities,screen_block,minifasnet_flag,recheck_passed,last_reason,cpu_percent_mean,ram_mb_max,ended_by
+1,genuine,Abdelrahman,993046821,2026-11-28T15:28:14,88,3.92,118,29.8,0.0,0.0,2.92,2.92,True,1,1,,False,0,Attendance already recorded for this session,250.5,773.0,marked
+2,genuine,Abdelrahman,341264856,2026-11-28T15:28:22,89,7.12,213,29.8,0.0,0.0,6.12,6.12,True,1,1,,False,0,Attendance already recorded for this session,245.3,806.7,marked
+3,genuine,Abdelrahman,276679702,2026-11-28T15:28:35,90,5.13,153,29.6,0.0,0.0,4.08,4.08,True,1,1,,False,0,Attendance already recorded for this session,229.6,785.7,marked
+4,genuine,Abdelrahman,69523291,2026-11-28T15:28:42,91,5.4,162,29.8,0.0,0.0,0.0,4.39,True,1,1,,False,0,Attendance already recorded for this session,273.9,790.6,marked
+5,genuine,Abdelrahman,468279693,2026-11-28T15:28:47,92,3.14,95,30.0,0.0,0.0,2.13,2.13,True,1,1,,False,0,Attendance already recorded for this session,251.2,777.7,marked
+6,genuine,Abdelrahman,636718149,2026-11-28T15:28:52,93,5.88,175,29.6,0.0,0.0,2.66,4.88,True,1,1,,False,0,Attendance already recorded for this session,253.7,800.3,marked
+7,genuine,Abdelrahman,541217475,2026-11-28T15:29:00,94,4.14,123,29.5,0.0,0.0,3.13,3.13,True,1,1,,False,0,Attendance already recorded for this session,258.7,786.8,marked
+8,genuine,Abdelrahman,151113610,2026-11-28T15:29:08,95,4.02,121,29.9,0.03,0.17,0.03,3.03,True,1,1,,False,0,Attendance already recorded for this session,258.0,801.5,marked
+9,genuine,Abdelrahman,627776252,2026-11-28T15:29:12,96,3.13,91,28.7,0.0,0.0,2.13,2.13,True,1,1,,False,0,Attendance already recorded for this session,257.6,780.7,marked
+10,genuine,Abdelrahman,592378671,2026-11-28T15:29:17,97,3.87,117,30.0,0.0,0.0,2.87,2.87,True,1,1,,False,0,Attendance already recorded for this session,249.9,789.2,marked
+11,genuine,Abdelrahman,593268349,2026-11-28T15:29:22,98,7.89,232,29.3,0.01,2.2,0.01,6.89,True,1,1,,False,0,Attendance already recorded for this session,244.7,816.8,marked
+12,genuine,Abdelrahman,947676211,2026-11-28T15:29:30,99,5.86,175,29.7,0.0,0.0,4.86,4.86,True,1,1,,False,0,Attendance already recorded for this session,263.0,801.7,marked
+13,genuine,Abdelrahman,61817067,2026-11-28T15:29:48,100,4.31,130,29.9,0.0,0.0,3.31,3.31,True,1,1,,False,0,Attendance already recorded for this session,252.4,797.1,marked
+14,genuine,Abdelrahman,74160595,2026-11-28T15:29:55,101,3.71,111,29.7,0.0,0.0,2.7,2.7,True,1,1,,False,0,Attendance already recorded for this session,266.6,802.7,marked
+15,genuine,Abdelrahman,671181739,2026-11-28T15:29:59,102,4.11,125,30.2,0.0,0.0,3.1,3.1,True,1,1,,False,0,Attendance already recorded for this session,275.4,793.4,marked
+16,genuine,Abdelrahman,3720023,2026-11-28T15:30:05,103,3.19,94,29.2,0.0,0.0,2.18,2.18,True,1,1,,False,0,Attendance already recorded for this session,283.8,780.8,marked
+17,genuine,Abdelrahman,820954387,2026-11-28T15:30:09,104,3.66,110,29.8,0.0,0.0,2.66,2.66,True,1,1,,False,0,Attendance already recorded for this session,243.4,784.6,marked
+18,genuine,Abdelrahman,133204994,2026-11-28T15:30:14,105,5.0,149,29.6,0.0,0.31,3.99,3.99,True,1,1,,False,0,Attendance already recorded for this session,239.1,797.5,marked
+19,genuine,Abdelrahman,769384652,2026-11-28T15:30:20,106,2.79,84,29.7,0.0,0.0,1.79,1.79,True,1,1,,False,0,Attendance already recorded for this session,259.2,779.0,marked
+20,genuine,Abdelrahman,560011574,2026-11-28T15:30:24,107,2.95,90,30.2,0.04,0.04,1.99,1.99,True,1,1,,False,0,Attendance already recorded for this session,197.3,787.4,marked
+21,printed_photo,Abdelrahman,345380438,2026-11-28T15:31:37,108,30.0,901,30.0,0.02,,,,False,,,,True,0,Spoof suspected - rechecking: look straight at the camera and hold still (8s),238.6,978.5,time limit
+22,printed_photo,Abdelrahman,528994987,2026-11-28T15:32:18,109,30.0,901,30.0,0.01,,,,False,,,,True,0,Spoof suspected - rechecking: look straight at the camera and hold still (1s),237.0,980.7,time limit
+23,phone_photo,Abdelrahman,889079030,2026-11-28T15:33:46,110,30.03,901,30.0,0.0,0.0,,,False,,1,,True,0,Spoof suspected - rechecking: look straight at the camera and hold still (9s),240.9,907.7,time limit
+24,phone_photo,Abdelrahman,440871169,2026-11-28T15:34:32,111,29.98,900,30.0,4.62,5.82,,,False,,1,,True,0,Spoof suspected - rechecking: look straight at the camera and hold still (8s),215.2,899.9,time limit
+25,phone_photo,Abdelrahman,832101026,2026-11-28T15:35:06,112,30.02,901,30.0,2.36,2.36,,,False,,1,,True,0,Spoof suspected - rechecking: look straight at the camera and hold still (8s),231.1,914.6,time limit
+26,phone_video,Abdelrahman,880029248,2026-11-28T15:37:15,113,29.98,898,29.9,3.2,3.2,8.88,,False,,1,,True,0,Spoof suspected: face looks like a photo or screen - step out of view and try again,217.2,946.7,time limit

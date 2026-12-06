@@ -1,0 +1,51 @@
+attempt,session,start,end,lines,attack_type,identity,recheck,attendance_marked_within_30s
+1,22,2026-10-18 08:16:17,2026-10-18 08:16:26,2,phone detected,not logged,-,False
+2,38,2026-10-19 03:05:17,2026-10-19 03:05:17,1,TV / laptop screen detected,not logged,-,False
+3,35,2026-10-19 03:20:59,2026-10-19 03:20:59,1,phone detected,enrolled student,-,False
+4,35,2026-10-19 03:21:44,2026-10-19 03:21:44,1,TV / laptop screen detected,enrolled student,-,False
+5,34,2026-10-19 03:36:21,2026-10-19 03:36:21,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+6,46,2026-10-20 21:52:39,2026-10-20 21:52:54,3,photo/screen frames (MiniFASNet),enrolled student,failed,False
+7,46,2026-10-20 21:57:53,2026-10-20 21:57:53,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+8,46,2026-10-20 22:00:12,2026-10-20 22:00:12,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+9,46,2026-10-20 22:05:21,2026-10-20 22:05:21,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+10,55,2026-10-21 21:47:45,2026-10-21 21:47:45,1,TV / laptop screen detected,enrolled student,-,False
+11,3,2026-10-21 21:48:21,2026-10-21 21:48:29,2,photo/screen frames (MiniFASNet),enrolled student,passed,False
+12,3,2026-10-21 21:50:29,2026-10-21 21:50:41,3,phone detected,Unknown,-,False
+13,55,2026-10-21 22:05:22,2026-10-21 22:05:32,3,photo/screen frames (MiniFASNet),enrolled student,passed,False
+14,55,2026-10-21 22:05:55,2026-10-21 22:05:55,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+15,55,2026-10-21 22:33:40,2026-10-21 22:33:40,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+16,55,2026-10-21 22:34:15,2026-10-21 22:34:15,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+17,55,2026-10-21 22:36:10,2026-10-21 22:36:10,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+18,55,2026-10-21 22:36:38,2026-10-21 22:36:38,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+19,55,2026-10-21 22:37:00,2026-10-21 22:37:00,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+20,55,2026-10-21 22:37:16,2026-10-21 22:37:16,1,photo/screen frames (MiniFASNet),Unknown,-,False
+21,55,2026-10-21 22:37:44,2026-10-21 22:37:44,1,photo/screen frames (MiniFASNet),Unknown,passed,False
+22,55,2026-10-21 22:38:35,2026-10-21 22:38:35,1,photo/screen frames (MiniFASNet),Unknown,passed,False
+23,55,2026-10-21 22:39:45,2026-10-21 22:39:45,1,photo/screen frames (MiniFASNet),Unknown,-,False
+24,55,2026-10-21 22:40:55,2026-10-21 22:40:55,1,photo/screen frames (MiniFASNet),Unknown,-,False
+25,50,2026-10-24 16:49:06,2026-10-24 16:49:37,5,photo/screen frames (MiniFASNet),enrolled student,failed,False
+26,50,2026-10-24 16:50:11,2026-10-24 16:50:15,2,photo/screen frames (MiniFASNet),enrolled student,passed,True
+27,49,2026-10-25 22:11:40,2026-10-25 22:11:40,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+28,49,2026-10-25 22:12:08,2026-10-25 22:12:08,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+29,60,2026-10-26 14:03:24,2026-10-26 14:03:24,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+30,60,2026-10-26 14:03:48,2026-10-26 14:03:51,2,photo/screen frames (MiniFASNet),enrolled student,passed,False
+31,60,2026-10-26 14:05:05,2026-10-26 14:05:15,2,photo/screen frames (MiniFASNet),enrolled student,passed,False
+32,60,2026-10-26 14:05:51,2026-10-26 14:05:51,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+33,64,2026-10-26 14:13:49,2026-10-26 14:13:49,2,TV / laptop screen detected,enrolled student,failed,False
+34,64,2026-10-26 14:14:39,2026-10-26 14:15:22,8,photo/screen frames (MiniFASNet),Unknown,failed,False
+35,64,2026-10-26 14:15:49,2026-10-26 14:16:14,8,phone detected,enrolled student,failed,False
+36,64,2026-10-26 14:16:40,2026-10-26 14:16:40,1,photo/screen frames (MiniFASNet),Unknown,-,False
+37,64,2026-10-26 14:17:51,2026-10-26 14:18:03,6,TV / laptop screen detected,enrolled student,-,False
+38,64,2026-10-26 14:20:52,2026-10-26 14:20:52,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+39,65,2026-10-26 14:22:00,2026-10-26 14:22:00,1,photo/screen frames (MiniFASNet),enrolled student,failed,False
+40,65,2026-10-26 14:22:28,2026-10-26 14:22:32,4,TV / laptop screen detected,enrolled student,failed,False
+41,65,2026-10-26 14:22:48,2026-10-26 14:23:21,10,TV / laptop screen detected,enrolled student,-,False
+42,65,2026-10-26 14:23:51,2026-10-26 14:23:55,4,TV / laptop screen detected,enrolled student,failed,False
+43,69,2026-10-28 11:25:32,2026-10-28 11:25:32,1,photo/screen frames (MiniFASNet),Unknown,-,False
+44,74,2026-11-04 16:52:38,2026-11-04 16:52:38,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+45,74,2026-11-04 16:54:42,2026-11-04 16:54:42,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+46,75,2026-11-04 17:47:45,2026-11-04 17:47:45,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+47,76,2026-11-04 19:22:24,2026-11-04 19:22:24,1,photo/screen frames (MiniFASNet),enrolled student,-,False
+48,76,2026-11-04 19:23:11,2026-11-04 19:23:11,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+49,75,2026-11-05 12:55:33,2026-11-05 12:55:33,1,photo/screen frames (MiniFASNet),enrolled student,passed,False
+50,75,2026-11-05 12:56:17,2026-11-05 12:56:17,1,photo/screen frames (MiniFASNet),enrolled student,-,False

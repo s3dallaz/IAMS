@@ -1,0 +1,902 @@
+t,faces,multiple,identity,recognised,distance,liveness,blinks,blinks_needed,challenge,challenge_state,spoof_score,marked,reason
+0.017,1,False,Unknown,False,,unknown,0,2,none,inactive,0.148,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+0.049,1,False,Unknown,False,,unknown,0,2,none,inactive,0.148,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+0.093,1,False,Unknown,False,,unknown,0,2,none,inactive,0.148,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+0.115,1,False,Unknown,False,,unknown,0,2,none,inactive,0.148,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+0.146,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Unknown person - not enrolled
+0.177,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Unknown person - not enrolled
+0.209,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Unknown person - not enrolled
+0.294,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Unknown person - not enrolled
+0.305,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Unknown person - not enrolled
+0.323,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Unknown person - not enrolled
+0.354,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.387,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.418,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.449,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.495,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.515,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.546,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.581,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.625,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.661,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.702,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.722,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.15,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.755,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.17,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.785,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.17,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.818,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.17,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.848,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.17,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.896,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.17,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.915,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.17,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.945,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.172,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+0.996,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.172,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.026,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.172,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.064,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.172,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.103,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.172,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.124,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.172,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.154,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.186,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.219,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.249,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.282,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.317,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+1.347,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.166,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.395,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.166,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.424,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.166,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.46,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.166,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.491,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.166,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.521,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.166,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.555,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.155,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.584,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.155,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.618,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.155,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.651,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.155,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.681,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.155,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.715,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.155,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.76,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.168,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.793,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.168,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.827,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.168,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.861,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.168,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.89,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.168,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.922,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.168,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.957,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.168,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+1.984,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.164,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.019,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.164,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.049,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.164,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.081,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.164,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.133,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.164,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.163,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.164,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.196,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.162,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.227,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.162,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.263,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.162,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.288,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.162,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.325,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.162,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.355,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.162,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+2.387,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.163,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.42,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.163,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.45,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.163,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.48,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.163,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.53,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.163,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.563,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.157,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.598,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.157,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.628,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.157,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.662,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.157,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.69,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.157,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.732,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.157,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.757,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.157,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.785,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.145,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.816,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.145,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.848,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.145,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.899,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.145,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.938,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.145,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.962,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.145,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+2.996,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.141,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.025,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.141,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.061,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.141,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.091,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.141,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.136,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.141,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.156,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.141,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.184,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.123,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.218,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.123,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.266,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.123,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.298,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.123,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.337,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.123,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.362,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.123,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+3.397,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.425,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.46,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.489,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.521,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.557,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.584,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.619,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.129,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.664,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.129,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.699,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.129,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.731,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.129,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.766,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.129,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.794,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.826,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.859,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.889,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.923,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.965,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+3.987,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.034,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.066,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.1,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.13,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.171,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.195,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.227,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.258,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.292,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.322,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.366,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.402,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.111,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+4.435,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.103,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.463,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.103,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.498,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.103,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.531,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.103,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.574,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.103,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.596,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.103,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.625,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.115,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.663,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.115,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.689,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.115,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.722,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.115,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.757,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.115,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.801,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.115,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.833,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.108,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.865,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.108,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.898,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.108,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.93,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.108,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.975,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.108,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+4.997,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.108,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.027,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.106,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.062,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.106,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.089,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.106,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.123,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.106,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.181,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.106,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.202,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.106,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.235,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.267,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.297,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.331,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.361,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.397,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.427,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+5.458,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.101,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.489,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.101,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.54,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.101,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.571,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.101,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.603,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.101,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.636,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.667,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.698,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.729,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.762,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.802,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.829,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.862,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.122,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.888,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.122,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.938,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.122,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+5.97,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.122,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.003,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.122,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.034,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.064,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.098,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.131,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.16,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.207,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.228,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.102,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.262,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.307,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.34,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.368,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.404,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+6.435,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.095,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.465,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.095,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.498,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.095,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.528,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.095,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.56,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.095,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.607,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.095,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.625,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.095,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.675,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.706,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.739,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.769,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.806,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.834,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.866,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.077,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.897,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.077,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.931,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.077,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+6.962,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.077,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.009,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.077,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.026,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.077,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.077,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.104,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.14,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.17,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.214,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.235,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.266,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.076,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.299,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.076,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.328,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.076,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.362,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.076,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.411,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.076,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.441,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.076,False,Spoof suspected - rechecking: look straight at the camera and hold still (4s)
+7.479,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.505,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.541,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.569,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.614,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.634,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.665,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.088,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.699,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.088,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.73,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.088,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.761,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.088,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.821,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.088,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.843,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.088,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.872,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.092,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.906,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.092,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.941,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.092,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+7.969,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.092,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.014,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.092,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.035,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.092,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.064,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.097,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.128,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.161,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.224,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.244,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.104,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.274,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.305,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.337,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.368,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.412,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.437,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.109,False,Spoof suspected - rechecking: look straight at the camera and hold still (3s)
+8.466,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.498,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.528,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.578,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.622,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.635,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.673,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.125,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.705,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.125,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.739,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.125,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.768,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.125,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.803,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.125,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.837,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.125,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.866,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.125,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.897,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.946,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.981,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+8.992,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.01,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.126,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.074,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.104,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.141,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.171,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.2,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.237,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.267,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.13,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.296,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.121,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.345,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.121,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.38,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.121,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.391,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.121,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.41,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.121,False,Spoof suspected - rechecking: look straight at the camera and hold still (2s)
+9.477,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.506,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.54,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.571,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.602,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.647,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.666,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.714,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.745,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.756,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.779,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.809,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.876,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.1,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.906,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.087,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.94,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.087,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+9.967,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.087,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.002,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.087,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.048,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.087,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.082,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.087,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.117,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.127,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.146,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.177,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.211,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.274,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.074,False,Spoof suspected - rechecking: look straight at the camera and hold still (1s)
+10.304,1,False,Unknown,False,,unknown,0,1,none,inactive,0.067,False,Spoof suspected - rechecking: look straight at the camera and hold still (0s)
+10.339,1,False,Unknown,False,,unknown,0,1,none,inactive,0.067,False,Spoof suspected - rechecking: look straight at the camera and hold still (0s)
+10.37,1,False,Unknown,False,,unknown,0,1,none,inactive,0.067,False,Spoof suspected - rechecking: look straight at the camera and hold still (0s)
+10.402,1,False,Unknown,False,,unknown,0,1,none,inactive,0.067,False,Spoof suspected - rechecking: look straight at the camera and hold still (0s)
+10.435,1,False,Unknown,False,,unknown,0,1,none,inactive,0.067,False,Spoof suspected - rechecking: look straight at the camera and hold still (0s)
+10.482,1,False,Unknown,False,,unknown,0,1,none,inactive,0.067,False,Spoof suspected - rechecking: look straight at the camera and hold still (0s)
+10.494,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.067,False,Spoof suspected - rechecking: look straight at the camera and hold still (0s)
+10.516,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.544,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.582,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.61,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.675,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.706,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.736,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.77,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.803,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.853,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.882,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.895,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.917,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.944,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+10.977,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.011,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.075,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.107,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.048,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.139,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.044,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.168,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.044,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.218,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.044,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.25,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.044,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.268,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.044,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.285,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.044,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.317,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.044,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.345,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.379,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.41,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.487,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.506,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.538,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.569,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.619,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.632,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.649,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.692,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.717,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.046,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.746,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.062,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.779,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.062,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.81,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.062,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.885,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.062,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.905,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.062,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.936,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.054,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+11.987,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.054,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.02,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.054,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.033,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.054,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.049,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.054,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.094,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.054,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.114,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.054,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.144,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.177,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.211,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.291,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.307,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.354,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.09,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.385,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.09,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.397,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.09,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.418,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.09,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.448,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.09,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.493,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.09,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.514,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.09,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.544,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.095,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.58,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.095,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.61,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.095,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.673,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.095,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.707,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.095,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.755,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.114,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.766,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.114,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.786,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.114,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.819,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.114,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.851,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.114,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.881,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.114,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.918,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.114,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.945,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.12,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+12.981,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.12,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.01,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.12,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.073,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.12,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.123,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.12,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.154,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.164,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.187,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.217,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.248,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.281,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.313,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.346,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.137,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.378,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.144,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.41,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.144,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.492,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.144,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.524,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.144,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.537,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.144,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.555,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.143,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.587,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.143,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.617,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.143,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.649,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.143,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.682,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.143,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.718,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.143,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.748,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.143,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.778,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.125,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.809,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.125,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.889,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.125,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.908,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.125,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.932,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.125,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.955,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.125,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+13.985,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.121,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.018,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.121,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.051,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.121,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.081,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.121,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.126,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.121,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.145,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.121,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.177,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.093,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.209,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.093,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.289,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.093,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.3,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.093,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.333,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.093,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.357,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.093,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.386,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.089,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.42,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.089,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.448,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.089,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.48,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.089,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.528,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.089,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.546,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.089,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.578,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.627,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.661,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.69,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.727,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.758,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.084,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.787,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.061,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.82,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.061,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.85,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.061,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.882,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.061,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.916,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.061,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.946,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.061,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+14.992,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.053,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.027,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.053,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.059,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.053,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.09,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.053,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.134,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.053,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.154,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.053,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.186,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.04,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.221,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.04,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.251,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.04,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.28,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.04,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.315,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.04,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.352,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.04,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.393,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.032,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.427,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.032,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.459,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.032,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.489,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.032,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.52,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.032,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.556,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.032,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.586,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.618,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.648,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.68,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.714,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.762,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.794,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.035,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.826,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.035,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.86,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.035,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.891,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.035,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.922,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.035,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.955,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.035,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+15.987,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.035,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.017,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.036,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.051,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.036,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.081,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.036,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.145,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.036,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.165,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.036,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.194,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.227,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.26,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.287,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.323,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.357,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.385,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.034,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.42,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.452,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.48,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.53,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.563,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.594,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.028,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.626,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.028,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.66,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.028,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.69,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.028,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.722,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.028,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.758,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.028,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.786,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.028,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.817,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.849,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.899,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.929,1,False,Unknown,False,,unknown,0,3,turn_right,active,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.966,1,False,Unknown,False,,unknown,0,3,none,inactive,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+16.995,1,False,Unknown,False,,unknown,0,3,none,inactive,0.03,False,Spoof suspected: face looks like a photo or screen - step out of view and try again
+17.027,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.005,False,Unknown person - not enrolled
+17.061,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.005,False,Unknown person - not enrolled
+17.088,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.005,False,Unknown person - not enrolled
+17.123,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.005,False,Unknown person - not enrolled
+17.17,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.005,False,Unknown person - not enrolled
+17.187,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.005,False,Unknown person - not enrolled
+17.217,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.038,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.285,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.038,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.297,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.038,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.329,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.038,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.375,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.038,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.395,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.038,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.426,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.073,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.458,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.073,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.487,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.073,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.522,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.073,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.567,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.073,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.589,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.073,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.618,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.666,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.697,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.728,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.776,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.797,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.078,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.827,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.862,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.89,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.923,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.954,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+17.986,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.114,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+18.035,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.105,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+18.064,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.105,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+18.098,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.105,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+18.13,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.105,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+18.177,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.105,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+18.196,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.105,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+18.227,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.146,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.26,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.146,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.288,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.146,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.322,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.146,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.355,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.146,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.401,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.146,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.435,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.136,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.465,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.136,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.498,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.136,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.529,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.136,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.562,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.136,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.598,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.136,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.628,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.173,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.657,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.173,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.689,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.173,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.723,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.173,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.752,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.173,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.802,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.173,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.835,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.178,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.866,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.178,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.897,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.178,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.931,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.178,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.961,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.178,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+18.997,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.178,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.027,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.178,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.06,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.2,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.09,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.2,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.123,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.2,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.17,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.2,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.212,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.2,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.233,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.2,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+19.264,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.215,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.298,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.215,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.328,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.215,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.364,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.215,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.396,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.215,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.428,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.215,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.461,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.49,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.54,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.571,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.614,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.637,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.667,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.243,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.696,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.243,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.728,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.243,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.761,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.243,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.798,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.243,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.828,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.243,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.86,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.227,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.89,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.227,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.94,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.227,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+19.971,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.227,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.014,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.227,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.036,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.227,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.065,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.098,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.129,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.163,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.195,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.229,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.234,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+20.261,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.224,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.305,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.224,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.337,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.224,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.37,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.224,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.402,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.224,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.437,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.224,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.465,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.224,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.497,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.242,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.532,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.242,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.562,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.242,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.596,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.242,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.637,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.242,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.674,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.706,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.74,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.768,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.8,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.838,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.866,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.899,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.929,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.96,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+20.996,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.038,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.076,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.107,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.141,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.168,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.201,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.238,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.266,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.198,False,Spoof suspected - rechecking: look straight at the camera and hold still (7s)
+21.298,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.328,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.363,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.397,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.446,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.479,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.201,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.506,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.184,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.537,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.184,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.57,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.184,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.601,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.184,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.65,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.184,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.668,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.184,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.698,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.186,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.73,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.186,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.762,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.186,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.812,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.186,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.842,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.186,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.875,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.186,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.905,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.203,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.941,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.203,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+21.97,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.203,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.001,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.203,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.037,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.203,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.07,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.203,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.101,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.203,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.13,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.212,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.161,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.212,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.21,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.212,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.241,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.212,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.276,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.212,False,Spoof suspected - rechecking: look straight at the camera and hold still (6s)
+22.308,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.211,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.341,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.211,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.369,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.211,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.401,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.211,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.434,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.211,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.478,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.211,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.499,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.211,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.527,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.197,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.579,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.197,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.61,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.197,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.623,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.197,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.682,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.197,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.706,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.197,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.737,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.202,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.77,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.202,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.801,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.202,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.835,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.202,False,Spoof suspected - rechecking: look straight at the camera and hold still (5s)
+22.877,0,False,,,,,,,,,,False,
+22.899,0,False,,,,,,,,,,False,
+22.944,0,False,,,,,,,,,,False,
+22.977,0,False,,,,,,,,,,False,
+22.988,0,False,,,,,,,,,,False,
+23.011,0,False,,,,,,,,,,False,
+23.082,0,False,,,,,,,,,,False,
+23.105,0,False,,,,,,,,,,False,
+23.14,0,False,,,,,,,,,,False,
+23.171,0,False,,,,,,,,,,False,
+23.201,0,False,,,,,,,,,,False,
+23.235,0,False,,,,,,,,,,False,
+23.28,0,False,,,,,,,,,,False,
+23.302,0,False,,,,,,,,,,False,
+23.345,0,False,,,,,,,,,,False,
+23.379,0,False,,,,,,,,,,False,
+23.39,0,False,,,,,,,,,,False,
+23.41,0,False,,,,,,,,,,False,
+23.485,0,False,,,,,,,,,,False,
+23.507,0,False,,,,,,,,,,False,
+23.54,0,False,,,,,,,,,,False,
+23.568,0,False,,,,,,,,,,False,
+23.6,0,False,,,,,,,,,,False,
+23.636,0,False,,,,,,,,,,False,
+23.678,0,False,,,,,,,,,,False,
+23.714,0,False,,,,,,,,,,False,
+23.745,0,False,,,,,,,,,,False,
+23.756,0,False,,,,,,,,,,False,
+23.778,0,False,,,,,,,,,,False,
+23.809,0,False,,,,,,,,,,False,
+23.886,0,False,,,,,,,,,,False,
+23.905,0,False,,,,,,,,,,False,
+23.936,0,False,,,,,,,,,,False,
+23.972,0,False,,,,,,,,,,False,
+24.0,0,False,,,,,,,,,,False,
+24.034,0,False,,,,,,,,,,False,
+24.091,0,False,,,,,,,,,,False,
+24.115,0,False,,,,,,,,,,False,
+24.125,0,False,,,,,,,,,,False,
+24.145,0,False,,,,,,,,,,False,
+24.178,0,False,,,,,,,,,,False,
+24.21,0,False,,,,,,,,,,False,
+24.288,0,False,,,,,,,,,,False,
+24.306,0,False,,,,,,,,,,False,
+24.339,0,False,,,,,,,,,,False,
+24.372,0,False,,,,,,,,,,False,
+24.402,0,False,,,,,,,,,,False,
+24.435,0,False,,,,,,,,,,False,
+24.495,0,False,,,,,,,,,,False,
+24.517,0,False,,,,,,,,,,False,
+24.528,0,False,,,,,,,,,,False,
+24.545,0,False,,,,,,,,,,False,
+24.579,0,False,,,,,,,,,,False,
+24.608,0,False,,,,,,,,,,False,
+24.674,0,False,,,,,,,,,,False,
+24.708,0,False,,,,,,,,,,False,
+24.74,0,False,,,,,,,,,,False,
+24.77,0,False,,,,,,,,,,False,
+24.802,0,False,,,,,,,,,,False,
+24.849,0,False,,,,,,,,,,False,
+24.893,0,False,,,,,,,,,,False,
+24.906,0,False,,,,,,,,,,False,
+24.917,0,False,,,,,,,,,,False,
+24.946,0,False,,,,,,,,,,False,
+24.979,0,False,,,,,,,,,,False,
+25.008,0,False,,,,,,,,,,False,
+25.073,0,False,,,,,,,,,,False,
+25.115,0,False,,,,,,,,,,False,
+25.139,0,False,,,,,,,,,,False,
+25.172,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.447,False,Unknown person - not enrolled
+25.217,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.447,False,Unknown person - not enrolled
+25.249,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.447,False,Unknown person - not enrolled
+25.261,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.447,False,Unknown person - not enrolled
+25.281,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.447,False,Unknown person - not enrolled
+25.32,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.447,False,Unknown person - not enrolled
+25.346,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.447,False,Unknown person - not enrolled
+25.377,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.283,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.408,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.283,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.478,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.283,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.516,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.283,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.541,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.283,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.569,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.34,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.619,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.34,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.65,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.34,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.663,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.34,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.682,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.34,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.716,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.34,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.745,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.34,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.779,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.28,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.81,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.28,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.873,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.28,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.921,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.28,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.941,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.28,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+25.986,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.255,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.019,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.255,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.03,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.255,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.047,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.255,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.081,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.255,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.124,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.255,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.147,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.255,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.177,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.259,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.212,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.259,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.273,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.259,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.319,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.259,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.354,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.259,False,Spoof suspected - rechecking: look straight at the camera and hold still (10s)
+26.384,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.235,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.396,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.235,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.419,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.235,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.448,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.235,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.481,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.235,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.531,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.235,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.548,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.235,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.579,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.21,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.608,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.21,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.673,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.21,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.719,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.21,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.755,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.21,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.786,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.196,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.798,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.196,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.82,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.196,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.851,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.196,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.882,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.196,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.928,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.196,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.948,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.196,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+26.98,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.187,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.011,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.187,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.073,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.187,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.133,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.187,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.156,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.187,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.166,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.187,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.186,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.152,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.219,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.152,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.248,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.152,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.283,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.152,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.314,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.152,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.35,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.152,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.378,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.152,False,Spoof suspected - rechecking: look straight at the camera and hold still (9s)
+27.411,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.161,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.49,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.161,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.536,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.161,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.553,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.161,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.567,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.161,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.587,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.161,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.619,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.65,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.68,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.715,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.759,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.779,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.119,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.81,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.889,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.899,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.923,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.957,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.181,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+27.986,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.218,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+28.018,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.218,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+28.05,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.218,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+28.08,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.218,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+28.115,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.218,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+28.148,1,False,Unknown,False,,unknown,0,1,turn_right,active,0.218,False,Spoof suspected - rechecking: look straight at the camera and hold still (8s)
+28.18,0,False,,,,,,,,,,False,
+28.21,0,False,,,,,,,,,,False,
+28.288,0,False,,,,,,,,,,False,
+28.298,0,False,,,,,,,,,,False,
+28.321,0,False,,,,,,,,,,False,
+28.354,0,False,,,,,,,,,,False,
+28.386,0,False,,,,,,,,,,False,
+28.418,0,False,,,,,,,,,,False,
+28.451,0,False,,,,,,,,,,False,
+28.483,0,False,,,,,,,,,,False,
+28.515,0,False,,,,,,,,,,False,
+28.555,0,False,,,,,,,,,,False,
+28.579,0,False,,,,,,,,,,False,
+28.624,0,False,,,,,,,,,,False,
+28.659,0,False,,,,,,,,,,False,
+28.689,0,False,,,,,,,,,,False,
+28.72,0,False,,,,,,,,,,False,
+28.759,0,False,,,,,,,,,,False,
+28.785,0,False,,,,,,,,,,False,
+28.818,0,False,,,,,,,,,,False,
+28.848,0,False,,,,,,,,,,False,
+28.88,0,False,,,,,,,,,,False,
+28.912,0,False,,,,,,,,,,False,
+28.959,0,False,,,,,,,,,,False,
+28.978,0,False,,,,,,,,,,False,
+29.027,0,False,,,,,,,,,,False,
+29.062,0,False,,,,,,,,,,False,
+29.088,0,False,,,,,,,,,,False,
+29.123,0,False,,,,,,,,,,False,
+29.167,0,False,,,,,,,,,,False,
+29.189,0,False,,,,,,,,,,False,
+29.217,0,False,,,,,,,,,,False,
+29.252,0,False,,,,,,,,,,False,
+29.281,0,False,,,,,,,,,,False,
+29.314,0,False,,,,,,,,,,False,
+29.346,0,False,,,,,,,,,,False,
+29.396,0,False,,,,,,,,,,False,
+29.424,0,False,,,,,,,,,,False,
+29.46,0,False,,,,,,,,,,False,
+29.49,0,False,,,,,,,,,,False,
+29.522,0,False,,,,,,,,,,False,
+29.568,0,False,,,,,,,,,,False,
+29.585,0,False,,,,,,,,,,False,
+29.622,0,False,,,,,,,,,,False,
+29.652,0,False,,,,,,,,,,False,
+29.682,0,False,,,,,,,,,,False,
+29.715,0,False,,,,,,,,,,False,
+29.775,0,False,,,,,,,,,,False,
+29.795,0,False,,,,,,,,,,False,
+29.827,0,False,,,,,,,,,,False,
+29.861,0,False,,,,,,,,,,False,
+29.888,0,False,,,,,,,,,,False,
+29.922,0,False,,,,,,,,,,False,
+29.956,0,False,,,,,,,,,,False,
+29.986,0,False,,,,,,,,,,False,
+30.018,0,False,,,,,,,,,,False,
