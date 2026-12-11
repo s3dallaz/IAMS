@@ -21,6 +21,8 @@ from src.ui.pages.login import (
     acting_user, has_pending_recovery_code, load_signed_in_user, render_account_box, render_first_setup,
     render_forced_password_change, render_login, render_recovery_code_screen,
 )
+from src.ui.language import apply_direction, apply_user_language, render_language_switch, setup_language
+from src.utils.i18n import t
 
 # Load environment variables
 load_dotenv()
@@ -51,10 +53,12 @@ def prepare_database() -> bool:
 
 def main():
     """Main application entry point."""
-    
+    # English / Arabic: chosen first, so every message below is in that language
+    setup_language()
+
     # Validate configuration on startup
     if not config.validate_config():
-        st.error("⚠️ Configuration validation failed. Please check your setup.")
+        st.error(t("⚠️ Configuration validation failed. Please check your setup."))
         logger.error("Configuration validation failed")
         return
     
@@ -62,7 +66,7 @@ def main():
     # columns) to an existing one - once per server start
     if not prepare_database():
         prepare_database.clear()  # try again on the next page load
-        st.error("⚠️ Database initialization failed.")
+        st.error(t("⚠️ Database initialization failed."))
         logger.error("Database initialization failed")
         return
     
@@ -72,10 +76,13 @@ def main():
 
     # Sign in first: nothing below is shown without an account
     auth = AuthService()
+    user = load_signed_in_user(auth)
+    apply_user_language(user)
+    apply_direction()
+    render_language_switch(user)
     if auth.needs_first_account():
         render_first_setup(auth)
         return
-    user = load_signed_in_user(auth)
     if user is None:
         render_login(auth)
         return
@@ -92,8 +99,8 @@ def main():
     pages = pages_for(user, teaches=teaches)
     if st.session_state.get("navigation") not in pages:
         st.session_state["navigation"] = pages[0]
-    st.sidebar.title("Navigation")
-    page = st.sidebar.radio("Go to", pages, key="navigation")
+    st.sidebar.title(t("Navigation"))
+    page = st.sidebar.radio(t("Go to"), pages, key="navigation", format_func=t)
     render_account_box(auth, user)
 
     # Render selected page

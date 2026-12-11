@@ -19,6 +19,8 @@ from src.services.auth_service import (
 )
 from src.ui.pages.login import NO_SUGGESTIONS, current_user
 from src.utils.logger import get_logger
+from src.ui.language import dataframe
+from src.utils.i18n import t, tm
 
 logger = get_logger(__name__)
 
@@ -41,60 +43,60 @@ def generate_temporary_password() -> str:
 def render_second_it_warning(auth: AuthService, user: Dict[str, Any]) -> None:
     """IT users see this while only one IT account exists: if it is lost, nobody can manage admins / IT."""
     if has_role(user, Role.IT) and auth.active_it_accounts() < 2:
-        st.warning("⚠️ **Only one IT account exists.** If its password and recovery code are both lost, "
+        st.warning(t("⚠️ **Only one IT account exists.** If its password and recovery code are both lost, "
                    "nobody can manage Admin and IT accounts. Create a **second IT account** for another "
-                   "trusted person (Users → Create an account → role IT).")
+                   "trusted person (Users → Create an account → role IT)."))
 
 
 def account_status(user: Dict[str, Any], now: datetime) -> str:
     if not user['is_active']:
-        return "⏸️ Deactivated"
+        return t("⏸️ Deactivated")
     locked_until = user.get('locked_until')
     if locked_until and datetime.strptime(str(locked_until)[:19], DB_TIME_FORMAT) > now:
-        return "🔒 Locked"
+        return t("🔒 Locked")
     if user['must_change_password']:
-        return "🔑 Must set password"
-    return "✅ Active"
+        return t("🔑 Must set password")
+    return t("✅ Active")
 
 
 def render_users():
     """Main function to render the Users page."""
     actor = current_user()
     auth = AuthService()
-    st.title("👥 Users")
-    st.markdown("Accounts that can sign in. **Admins** manage instructor accounts; **IT** manages every account.")
+    st.title(t("👥 Users"))
+    st.markdown(t("Accounts that can sign in. **Admins** manage instructor accounts; **IT** manages every account."))
     st.markdown("---")
     _show_flash()
     render_second_it_warning(auth, actor)
 
     manageable_roles = [role for role in ROLE_LEVELS if can_manage(actor, role)]
-    with st.expander("➕ Create an account", expanded=False):
+    with st.expander(t("➕ Create an account"), expanded=False):
         with st.form(f"create_user_form_{st.session_state.get(TABLE_VERSION_KEY, 0)}"):
             c1, c2 = st.columns(2)
-            full_name = c1.text_input("Full name *", placeholder="e.g. Dr. Sara Ali", autocomplete=NO_SUGGESTIONS)
-            username = c2.text_input("Username *", placeholder="e.g. sara.ali", autocomplete=NO_SUGGESTIONS,
-                                     help="3-30 letters, digits, '.', '_' or '-'")
-            role = st.selectbox("Role", manageable_roles, format_func=ROLE_LABELS.get)
-            if st.form_submit_button("Create account", type="primary"):
+            full_name = c1.text_input(t("Full name *"), placeholder=t("e.g. Dr. Sara Ali"), autocomplete=NO_SUGGESTIONS)
+            username = c2.text_input(t("Username *"), placeholder=t("e.g. sara.ali"), autocomplete=NO_SUGGESTIONS,
+                                     help=t("3-30 letters, digits, '.', '_' or '-'"))
+            role = st.selectbox(t("Role"), manageable_roles, format_func=lambda r: t(ROLE_LABELS.get(r, r)))
+            if st.form_submit_button(t("Create account"), type="primary"):
                 password = generate_temporary_password()
                 try:
                     auth.create_user(actor, username, full_name, role, password)
                 except AuthError as e:
-                    st.error(f"❌ {e}")
+                    st.error("❌ " + tm(e))
                 else:
-                    _flash_password(f"✅ Account **{username.strip()}** created.", password)
+                    _flash_password(t("✅ Account **{username}** created.", username=username.strip()), password)
                     st.rerun()
 
     users = auth.list_users(actor)
     now = datetime.now(timezone.utc).replace(tzinfo=None)
-    st.caption(f"{len(users)} account(s). **Select a row** to change it.")
-    event = st.dataframe(
+    st.caption(t('{n_users} account(s). **Select a row** to change it.', n_users=len(users)))
+    event = dataframe(
         [{
-            'Name': u['full_name'],
-            'Username': u['username'],
-            'Role': ROLE_LABELS.get(u['role'], u['role']),
-            'Status': account_status(u, now),
-            'Last login': _local_time(u['last_login_at']),
+            t('Name'): u['full_name'],
+            t('Username'): u['username'],
+            t('Role'): t(ROLE_LABELS.get(u['role'], u['role'])),
+            t('Status'): account_status(u, now),
+            t('Last login'): _local_time(u['last_login_at']),
         } for u in users],
         width="stretch", hide_index=True, on_select="rerun", selection_mode="single-row",
         key=f"users_table_{st.session_state.get(TABLE_VERSION_KEY, 0)}",
@@ -107,41 +109,42 @@ def render_users():
 def _render_user_actions(auth: AuthService, actor: Dict[str, Any], user: Dict[str, Any], now: datetime):
     st.markdown(f"#### ⚙️ {user['full_name']} (`{user['username']}`)")
     if not can_manage(actor, user['role']):
-        st.info(f"Only IT can change {ROLE_LABELS[user['role']]} accounts.")
+        st.info(t('Only IT can change {role} accounts.', role=t(ROLE_LABELS[user['role']])))
         return
     is_me = user['id'] == actor['id']
 
     b1, b2, b3 = st.columns(3)
-    if b1.button("🔑 Reset password", key=f"reset_{user['id']}", width="stretch",
-                 help="Gives a new temporary password and unlocks the account"):
+    if b1.button(t("🔑 Reset password"), key=f"reset_{user['id']}", width="stretch",
+                 help=t("Gives a new temporary password and unlocks the account")):
         password = generate_temporary_password()
         _run(lambda: auth.reset_password(actor, user['id'], password),
-             f"🔑 New temporary password for **{user['username']}**.", password)
-    if account_status(user, now) == "🔒 Locked":
-        if b2.button("🔓 Unlock", key=f"unlock_{user['id']}", width="stretch"):
-            _run(lambda: auth.unlock(actor, user['id']), f"🔓 **{user['username']}** unlocked.")
+             t("🔑 New temporary password for **{username}**.", username=user['username']), password)
+    if account_status(user, now) == t("🔒 Locked"):
+        if b2.button(t("🔓 Unlock"), key=f"unlock_{user['id']}", width="stretch"):
+            _run(lambda: auth.unlock(actor, user['id']), t("🔓 **{username}** unlocked.", username=user['username']))
     if user['is_active']:
-        if b3.button("⏸️ Deactivate", key=f"deact_{user['id']}", width="stretch", disabled=is_me,
-                     help="You can't deactivate yourself" if is_me else "They can no longer sign in"):
-            _run(lambda: auth.set_active(actor, user['id'], False), f"⏸️ **{user['username']}** deactivated.")
-    elif b3.button("▶️ Activate", key=f"act_{user['id']}", width="stretch"):
-        _run(lambda: auth.set_active(actor, user['id'], True), f"▶️ **{user['username']}** activated.")
+        if b3.button(t("⏸️ Deactivate"), key=f"deact_{user['id']}", width="stretch", disabled=is_me,
+                     help=t("You can't deactivate yourself") if is_me else t("They can no longer sign in")):
+            _run(lambda: auth.set_active(actor, user['id'], False),
+                 t("⏸️ **{username}** deactivated.", username=user['username']))
+    elif b3.button(t("▶️ Activate"), key=f"act_{user['id']}", width="stretch"):
+        _run(lambda: auth.set_active(actor, user['id'], True), t("▶️ **{username}** activated.", username=user['username']))
 
     with st.form(f"edit_user_{user['id']}"):
         c1, c2 = st.columns(2)
-        full_name = c1.text_input("Full name", value=user['full_name'], autocomplete=NO_SUGGESTIONS)
+        full_name = c1.text_input(t("Full name"), value=user['full_name'], autocomplete=NO_SUGGESTIONS)
         roles = [role for role in ROLE_LEVELS if can_manage(actor, role)]
-        role = c2.selectbox("Role", roles, index=roles.index(user['role']), format_func=ROLE_LABELS.get,
-                            disabled=is_me, help="You can't change your own role" if is_me else None)
-        if st.form_submit_button("Save changes"):
-            _run(lambda: auth.update_user(actor, user['id'], full_name, role), "✅ Saved.")
+        role = c2.selectbox(t("Role"), roles, index=roles.index(user['role']), format_func=lambda r: t(ROLE_LABELS.get(r, r)),
+                            disabled=is_me, help=t("You can't change your own role") if is_me else None)
+        if st.form_submit_button(t("Save changes")):
+            _run(lambda: auth.update_user(actor, user['id'], full_name, role), t("✅ Saved."))
 
 
 def _run(action, message: str, password: str = None):
     try:
         action()
     except AuthError as e:
-        st.error(f"❌ {e}")
+        st.error("❌ " + tm(e))
         return
     if password:
         _flash_password(message, password)
@@ -163,8 +166,8 @@ def _show_flash():
     message, password = flash
     st.success(message)
     if password:
-        st.markdown("**Temporary password** (shown only now - give it to the person; they must choose "
-                    "their own at the first login):")
+        st.markdown(t("**Temporary password** (shown only now - give it to the person; they must choose "
+                    "their own at the first login):"))
         st.code(password, language=None)
 
 

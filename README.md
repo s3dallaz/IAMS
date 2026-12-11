@@ -22,6 +22,9 @@ This project is an AI-powered attendance system that automates student attendanc
 * **Fix attendance by hand**: change any student's status (Present / Late / Absent) right in that list — e.g. a student the camera missed. Changes are labelled *Instructor* and are kept even if the session's times are edited later
 * The camera turns itself off when its session ends
 
+**Languages**
+* English or Arabic interface (right to left), chosen in the sidebar and remembered per user; Arabic PDF reports and camera instructions. CSV exports stay in English
+
 **Students & reports**
 * Student registry with face enrollment from the camera or from photos
 * Bulk import of students (Excel / CSV) and face photos (ZIP), with a duplicate-face check
@@ -339,7 +342,7 @@ Nothing needs to be configured: the app runs without a `.env` file and needs no 
 Not part of this project; ideas if it grows:
 
 * **Use from several devices** - a school server with classroom PCs, HTTPS and device keys (today the app only opens on its own PC)
-* **New design** - a visual redesign of the whole app, with an Arabic language option
+* **New design** - a visual redesign of the whole app
 
 ## 📚 Documentation
 

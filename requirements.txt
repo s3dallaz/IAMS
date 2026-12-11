@@ -41,3 +41,6 @@ Pillow>=12.3.0,<13.0.0
 
 # --- PDF reports -------------------------------------------------------
 fpdf2>=2.8.9,<3.0.0
+# Arabic in the PDF reports and on the camera video: joins the Arabic
+# letters (text shaping). The fonts are in assets/fonts (SIL Open Font License).
+uharfbuzz>=0.56.4,<1.0.0

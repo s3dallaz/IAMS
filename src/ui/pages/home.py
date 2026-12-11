@@ -34,6 +34,8 @@ from src.ui.pages.session_management import (
     DETAIL_SELECTOR_KEY, TAB_CREATE, TAB_DETAILS, TABS_KEY,
 )
 from src.utils.logger import get_logger
+from src.ui.language import dataframe
+from src.utils.i18n import local_date, t, tr_frame
 
 logger = get_logger(__name__)
 
@@ -81,16 +83,16 @@ def _go(page: str, **state: Any) -> None:
 
 
 def _go_create_session() -> None:
-    _go(PAGE_SESSIONS, **{TABS_KEY: TAB_CREATE})
+    _go(PAGE_SESSIONS, **{TABS_KEY: t(TAB_CREATE)})
 
 
 def _go_start_class() -> None:
     """Courses & Sections, on the tab with each section's "Start session now" button."""
-    _go(PAGE_COURSES, **{COURSES_TABS_KEY: COURSES_TAB_SECTIONS})
+    _go(PAGE_COURSES, **{COURSES_TABS_KEY: t(COURSES_TAB_SECTIONS)})
 
 
 def _go_session_details(session_id: int) -> None:
-    _go(PAGE_SESSIONS, **{TABS_KEY: TAB_DETAILS, 'selected_session_id': session_id,
+    _go(PAGE_SESSIONS, **{TABS_KEY: t(TAB_DETAILS), 'selected_session_id': session_id,
                           DETAIL_SELECTOR_KEY: session_id})
 
 
@@ -142,7 +144,7 @@ def trend_last_days(trend: List[Dict[str, Any]], today: datetime, days: int = TR
     for offset in range(days - 1, -1, -1):
         day = (today - timedelta(days=offset)).date()
         row = by_day.get(day.isoformat(), {})
-        rows.append({'Day': day.strftime('%d %b'),
+        rows.append({'Day': local_date(day, '%d %b'),
                      'Present': int(row.get('present_count') or 0),
                      'Late': int(row.get('late_count') or 0)})
     return pd.DataFrame(rows)
@@ -181,24 +183,26 @@ def system_checks(students_without_faces: int, pending_samples: int,
     """Rows of the system check: icon, item, result."""
     def row(ok: Optional[bool], item: str, result: str) -> Dict[str, str]:
         icon = "✅" if ok else ("ℹ️" if ok is None else "⚠️")
-        return {'': icon, 'Item': item, 'Result': result}
+        return {'': icon, 'Item': t(item), 'Result': result}
 
     return [
-        row(True, "Database", "Connected"),
+        row(True, "Database", t("Connected")),
         row(not missing_models, "Face models",
-            "All found" if not missing_models else "Missing: " + ", ".join(missing_models)),
+            t("All found") if not missing_models else t("Missing: {files}", files=", ".join(missing_models))),
         row(scheduler_running, "Session timer",
-            "Running - sessions start and close on time" if scheduler_running
-            else "Not running - sessions start / close when a page is opened"),
+            t("Running - sessions start and close on time") if scheduler_running
+            else t("Not running - sessions start / close when a page is opened")),
         row(pending_samples == 0, "Recognition data",
-            "Ready" if pending_samples == 0
-            else f"{pending_samples} face sample(s) not prepared yet - done automatically when attendance starts"),
+            t("Ready") if pending_samples == 0
+            else t("{pending_samples} face sample(s) not prepared yet - done automatically when attendance starts",
+                   pending_samples=pending_samples)),
         row(students_without_faces == 0, "Face data",
-            "Every active student has face data" if students_without_faces == 0
-            else f"{students_without_faces} active student(s) have no face data and can't be recognised"),
+            t("Every active student has face data") if students_without_faces == 0
+            else t("{count} active student(s) have no face data and can't be recognised",
+                   count=students_without_faces)),
         row(None, "Camera",
-            f"On - session #{camera_session}" if camera_session
-            else "Off - it turns on only during an active session"),
+            t("On - session #{camera_session}", camera_session=camera_session) if camera_session
+            else t("Off - it turns on only during an active session")),
     ]
 
 
@@ -208,8 +212,8 @@ def render_home():
     """Render the Home page."""
     st.session_state.pop(NAV_PENDING_KEY, None)
     now = datetime.now()
-    st.title("🏠 Home")
-    st.caption(f"{now.strftime('%A, %d %B %Y')} · Intelligent Attendance Monitoring System")
+    st.title(t("🏠 Home"))
+    st.caption(t('{strftime} · Intelligent Attendance Monitoring System', strftime=local_date(now, '%A, %d %B %Y')))
     user = current_user()
     render_second_it_warning(AuthService(), user)
     if not sees_everything(user):
@@ -228,7 +232,7 @@ def render_home():
         sample_counts = enrollment_service.get_all_samples_counts()
     except Exception as e:
         logger.error(f"Home page data failed to load: {e}")
-        st.error(f"Could not load the dashboard data: {e}")
+        st.error(t('Could not load the dashboard data: {e}', e=e))
         return
 
     with_faces = sum(1 for s in active_students if sample_counts.get(s['id'], 0) > 0)
@@ -247,8 +251,8 @@ def _render_getting_started(stats: Dict[str, Any], with_faces: int) -> None:
     steps = guide_steps(stats['total_students'], with_faces, stats['total_sessions'], stats['total_records'])
     done = sum(step['done'] for step in steps)
     all_done = done == len(steps)
-    title = ("✅ Getting started - all steps done" if all_done
-             else f"🚀 Getting started - {done} of {len(steps)} steps done")
+    title = (t("✅ Getting started - all steps done") if all_done
+             else t("🚀 Getting started - {done} of {total} steps done", done=done, total=len(steps)))
 
     with st.expander(title, expanded=not all_done):
         st.progress(done / len(steps))
@@ -256,11 +260,11 @@ def _render_getting_started(stats: Dict[str, Any], with_faces: int) -> None:
         for i, step in enumerate(steps):
             col_text, col_button = st.columns([5, 1])
             mark = "✅" if step['done'] else ("👉" if i == next_step else "⬜")
-            col_text.markdown(f"{mark} **{i + 1}. {step['title']}**  \n{step['how']}")
+            col_text.markdown(f"{mark} **{i + 1}. {t(step['title'])}**  \n{t(step['how'])}")
             if i == next_step:
-                col_button.button("Go", key=f"home_guide_{i}", type="primary",
+                col_button.button(t("Go"), key=f"home_guide_{i}", type="primary",
                                   on_click=_go, args=(step['page'],), width="stretch")
-        st.caption("Then see the results in **Statistics & Reports**.")
+        st.caption(t("Then see the results in **Statistics & Reports**."))
 
 
 @st.fragment(run_every=TODAY_REFRESH_SECONDS)
@@ -275,24 +279,24 @@ def _render_today() -> None:
     try:
         sessions = visible_sessions(user, session_service.get_sessions_overview())
     except Exception as e:
-        st.error(f"Could not load today's sessions: {e}")
+        st.error(t("Could not load today's sessions: {e}", e=e))
         return
 
-    st.subheader("📅 Today" if sees_everything(user) else "📅 Today - my classes")
+    st.subheader(t("📅 Today") if sees_everything(user) else t("📅 Today - my classes"))
 
     # Horizontal rows wrap on narrow screens instead of cutting text off
     # Only buttons for pages this user's role may open
     quick = st.container(horizontal=True)
     if not sees_everything(user):
-        quick.button("▶️ My classes", key="home_my_classes", on_click=_go, args=(MY_CLASSES,), type="primary",
-                     help="Your sections: start a session, see the class list")
+        quick.button(t("▶️ My classes"), key="home_my_classes", on_click=_go, args=(MY_CLASSES,), type="primary",
+                     help=t("Your sections: start a session, see the class list"))
     if can_open(user, PAGE_COURSES):
-        quick.button("▶️ Start a class", key="home_start_class", on_click=_go_start_class, type="primary",
-                     help="Pick a course and section, then start its session now")
-    quick.button("➕ New session", key="home_new_session", on_click=_go_create_session)
+        quick.button(t("▶️ Start a class"), key="home_start_class", on_click=_go_start_class, type="primary",
+                     help=t("Pick a course and section, then start its session now"))
+    quick.button(t("➕ New session"), key="home_new_session", on_click=_go_create_session)
     if can_open(user, PAGE_STUDENTS):
-        quick.button("👤 Add students", key="home_students", on_click=_go, args=(PAGE_STUDENTS,))
-    quick.button("📊 Reports", key="home_reports", on_click=_go, args=(PAGE_REPORTS,))
+        quick.button(t("👤 Add students"), key="home_students", on_click=_go, args=(PAGE_STUDENTS,))
+    quick.button(t("📊 Reports"), key="home_reports", on_click=_go, args=(PAGE_REPORTS,))
 
     active = [s for s in sessions if s['status'] == SessionStatus.ACTIVE]
     for session in active:
@@ -305,25 +309,25 @@ def _render_today() -> None:
             'Session': f"#{s['id']} {s['session_name']}",
             'Course': s.get('course_code') or '—',
             'Section': s.get('section_name') or '—',
-            'Status': STATUS_LABELS.get(s['status'], s['status']),
+            'Status': t(STATUS_LABELS.get(s['status'], s['status'])),
             'Present': s.get('present_count', 0),
             'Late': s.get('late_count', 0),
         } for s in today]
-        st.markdown("##### Today's sessions")
-        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+        st.markdown(t("##### Today's sessions"))
+        dataframe(tr_frame(pd.DataFrame(rows)), hide_index=True, width="stretch")
     elif not active:
-        st.info("No sessions today.")
+        st.info(t("No sessions today."))
 
     upcoming = next_session(sessions, now)
     if upcoming:
         start = _parse(upcoming['start_time'])
-        when = start.strftime('%H:%M today') if start.date() == now.date() else start.strftime('%a %d %b, %H:%M')
+        when = (t("{time} today", time=start.strftime('%H:%M')) if start.date() == now.date()
+                else local_date(start, '%a %d %b, %H:%M'))
         col_text, col_button = st.columns([5, 1])
-        col_text.markdown(f"⏭️ **Next session:** #{upcoming['id']} {upcoming['session_name']} "
-                          f"({upcoming.get('course_code') or '—'}) - starts {when}, by itself.")
-        col_button.button("View", key="home_next_view", on_click=_go_session_details,
+        col_text.markdown(t('⏭️ **Next session:** #{id} {session_name} ({value}) - starts {when}, by itself.', id=upcoming['id'], session_name=upcoming['session_name'], value=upcoming.get('course_code') or '—', when=when))
+        col_button.button(t("View"), key="home_next_view", on_click=_go_session_details,
                           args=(upcoming['id'],), width="stretch")
-    st.caption(f"Updated {now.strftime('%H:%M:%S')} · refreshes every {TODAY_REFRESH_SECONDS} s")
+    st.caption(t('Updated {strftime} · refreshes every {TODAY_REFRESH_SECONDS} s', strftime=now.strftime('%H:%M:%S'), TODAY_REFRESH_SECONDS=TODAY_REFRESH_SECONDS))
 
 
 def _render_active_session(stats_service: StatisticsService, session: Dict[str, Any]) -> None:
@@ -332,45 +336,44 @@ def _render_active_session(stats_service: StatisticsService, session: Dict[str, 
         section = (f" / {session['section_name']}" + (f" ({session['instructor_name']})"
                                                       if session.get('instructor_name') else "")
                    if session.get('section_name') else "")
-        st.markdown(f"🟢 **Running now: #{session['id']} {session['session_name']}** · "
-                    f"{session.get('course_code') or '—'}{section} · {_time_range(session)}")
+        st.markdown(t('🟢 **Running now: #{id} {session_name}** · {value}{section} · {time_range}', id=session['id'], session_name=session['session_name'], value=session.get('course_code') or '—', section=section, time_range=_time_range(session)))
         numbers = st.container(horizontal=True, gap="medium")
-        numbers.metric("Expected", _number(stats.get('expected_students')), width="content")
-        numbers.metric("Present", _number(stats.get('present_count')), width="content")
-        numbers.metric("Late", _number(stats.get('late_count')), width="content")
-        numbers.metric("Absent so far", _number(stats.get('absent_count')), width="content")
+        numbers.metric(t("Expected"), _number(stats.get('expected_students')), width="content")
+        numbers.metric(t("Present"), _number(stats.get('present_count')), width="content")
+        numbers.metric(t("Late"), _number(stats.get('late_count')), width="content")
+        numbers.metric(t("Absent so far"), _number(stats.get('absent_count')), width="content")
         rate = stats.get('attendance_percentage')
-        numbers.metric("Attendance", f"{rate}%" if rate is not None else "—", width="content")
+        numbers.metric(t("Attendance"), f"{rate}%" if rate is not None else "—", width="content")
         buttons = st.container(horizontal=True)
-        buttons.button("📷 Open camera", key=f"home_camera_{session['id']}", type="primary",
+        buttons.button(t("📷 Open camera"), key=f"home_camera_{session['id']}", type="primary",
                        on_click=_go_camera, args=(session['id'],))
-        buttons.button("🔍 Details", key=f"home_details_{session['id']}",
+        buttons.button(t("🔍 Details"), key=f"home_details_{session['id']}",
                        on_click=_go_session_details, args=(session['id'],))
 
 
 def _render_overview(stats_service: StatisticsService, session_service: SessionService,
                      stats: Dict[str, Any], active_students: int, without_faces: int,
                      now: datetime) -> None:
-    st.subheader("📊 Overview")
+    st.subheader(t("📊 Overview"))
     sessions = session_service.get_all_sessions()
     cards = st.container(horizontal=True)
-    cards.metric("Active students", f"{active_students:,}", border=True)
-    cards.metric("No face data", f"{without_faces:,}", border=True,
-                 help="Active students who can't be recognised yet. Add photos in Student Registry.")
-    cards.metric("Attendance rate", f"{stats['attendance_rate']}%", border=True,
-                 help="Attended / expected, over closed sessions")
-    cards.metric("Sessions (last 7 days)", sessions_in_last_days(sessions, now), border=True)
+    cards.metric(t("Active students"), f"{active_students:,}", border=True)
+    cards.metric(t("No face data"), f"{without_faces:,}", border=True,
+                 help=t("Active students who can't be recognised yet. Add photos in Student Registry."))
+    cards.metric(t("Attendance rate"), f"{stats['attendance_rate']}%", border=True,
+                 help=t("Attended / expected, over closed sessions"))
+    cards.metric(t("Sessions (last 7 days)"), sessions_in_last_days(sessions, now), border=True)
 
-    st.markdown(f"##### Attendance - last {TREND_DAYS} days")
+    st.markdown(t('##### Attendance - last {TREND_DAYS} days', TREND_DAYS=TREND_DAYS))
     trend = trend_last_days(stats_service.get_attendance_trend(), now)
     if trend[['Present', 'Late']].to_numpy().sum() > 0:
-        st.bar_chart(trend, x='Day', y=['Present', 'Late'], color=["#22c55e", "#f59e0b"])
+        st.bar_chart(tr_frame(trend), x=t('Day'), y=[t('Present'), t('Late')], color=["#22c55e", "#f59e0b"])
     else:
-        st.caption(f"No attendance in the last {TREND_DAYS} days yet.")
+        st.caption(t('No attendance in the last {TREND_DAYS} days yet.', TREND_DAYS=TREND_DAYS))
 
 
 def _render_system_check(enrollment_service: EnrollmentService, without_faces: int) -> None:
-    st.subheader("🩺 System check")
+    st.subheader(t("🩺 System check"))
     try:
         pending = enrollment_service.gallery_cache_status()['pending']
     except Exception as e:
@@ -381,10 +384,10 @@ def _render_system_check(enrollment_service: EnrollmentService, without_faces: i
                          _camera_session_id(), missing)
     problems = sum(1 for r in rows if r[''] == "⚠️")
     if problems:
-        st.warning(f"{problems} item(s) need attention.")
+        st.warning(t('{problems} item(s) need attention.', problems=problems))
     else:
-        st.success("Everything looks good.")
-    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+        st.success(t("Everything looks good."))
+    dataframe(tr_frame(pd.DataFrame(rows)), hide_index=True, width="stretch")
 
 
 def _time_range(session: Dict[str, Any]) -> str:
@@ -396,7 +399,7 @@ def _time_range(session: Dict[str, Any]) -> str:
     elif start.date() == datetime.now().date():
         text = start.strftime('%H:%M')
     else:
-        text = start.strftime('%d %b %H:%M')
+        text = local_date(start, '%d %b %H:%M')
     return f"{text} - {end.strftime('%H:%M')}" if end else text
 
 

@@ -36,8 +36,16 @@ from src.ui.pages.activity_log import render_session_history
 from src.ui.pages.checks_panel import render_checks_panel, render_close_session
 from src.ui.pages.login import current_user
 from src.utils.logger import get_logger
+from src.ui.language import column_labels, data_editor, dataframe
+from src.utils.i18n import t, tm
 
 logger = get_logger(__name__)
+_service_marked_by_label = marked_by_label
+
+
+def marked_by_label(marked_by, verified_by=None) -> str:
+    """'Camera', 'Instructor', ... in the current language."""
+    return tm(_service_marked_by_label(marked_by, verified_by))
 
 TAB_LIST = "📋 Sessions List"
 TAB_CREATE = "➕ Create New Session"
@@ -70,10 +78,10 @@ ATTENDANCE_LABELS = {
 
 def render_session_management():
     """Main function to render the Session Management page."""
-    st.title("📅 Attendance Session Management")
-    st.caption("Phase 4D: Session Lifecycle & Attendance Management")
-    st.markdown("Create, schedule, start, close, and monitor attendance sessions. "
-                "Scheduled sessions start and close automatically at their times.")
+    st.title(t("📅 Attendance Session Management"))
+    st.caption(t("Phase 4D: Session Lifecycle & Attendance Management"))
+    st.markdown(t("Create, schedule, start, close, and monitor attendance sessions. "
+                "Scheduled sessions start and close automatically at their times."))
     st.markdown("---")
 
     # Initialize services
@@ -88,7 +96,7 @@ def render_session_management():
     # Tabs track the open tab: only that tab's content runs, and the
     # "View" action can switch to the details tab
     tab_list, tab_create, tab_details = st.tabs(
-        [TAB_LIST, TAB_CREATE, TAB_DETAILS], key=TABS_KEY, on_change="rerun"
+        [t(TAB_LIST), t(TAB_CREATE), t(TAB_DETAILS)], key=TABS_KEY, on_change="rerun"
     )
 
     if tab_list.open:
@@ -111,22 +119,22 @@ def render_session_management():
 
 def render_sessions_list_tab(session_service: SessionService):
     """Render the list of sessions with filter and lifecycle action controls."""
-    st.subheader("📋 Existing Sessions")
+    st.subheader(t("📋 Existing Sessions"))
 
     col_filter, col_search = st.columns([1, 2])
 
     with col_filter:
         status_filter = st.selectbox(
-            "Filter by Status",
+            t("Filter by Status"),
             options=["All", SessionStatus.ACTIVE, SessionStatus.SCHEDULED, SessionStatus.CLOSED],
-            format_func=lambda x: "All Sessions" if x == "All" else f"{x.capitalize()} Sessions",
+            format_func=lambda x: t("All Sessions") if x == "All" else t(f"{x.capitalize()} Sessions"),
             key="session_status_filter"
         )
 
     with col_search:
         search = st.text_input(
-            "Search",
-            placeholder="Session name, course code or section",
+            t("Search"),
+            placeholder=t("Session name, course code or section"),
             key="session_list_search"
         ).strip().lower()
 
@@ -136,7 +144,7 @@ def render_sessions_list_tab(session_service: SessionService):
         ))
     except Exception as e:
         logger.error(f"Error loading sessions: {e}")
-        st.error(f"Failed to load sessions: {e}")
+        st.error(t('Failed to load sessions: {e}', e=e))
         return
 
     if search:
@@ -145,11 +153,12 @@ def render_sessions_list_tab(session_service: SessionService):
                     or search in (s.get('section_name') or '').lower()]
 
     if not sessions:
-        st.info("No sessions match." if search or status_filter != "All"
-                else "No sessions yet. Create one in the **➕ Create New Session** tab.")
+        st.info(t("No sessions match.") if search or status_filter != "All"
+                else t("No sessions yet. Create one in the **➕ Create New Session** tab."))
         return
 
-    st.caption(f"Showing {len(sessions)} session(s). **Select a row** to start, close, view, edit or delete it.")
+    st.caption(t('Showing {n_sessions} session(s). **Select a row** to start, close, view, edit '
+                 'or delete it.', n_sessions=len(sessions)))
 
     table_data = [{
         'ID': s['id'],
@@ -158,7 +167,7 @@ def render_sessions_list_tab(session_service: SessionService):
         'Section': s.get('section_name') or "—",
         'Start Time': format_datetime(s['start_time']),
         'End Time': format_datetime(s.get('end_time')),
-        'Status': STATUS_BADGES.get(s['status'], s['status']),
+        'Status': t(STATUS_BADGES.get(s['status'], s['status'])),
         'Present': s['present_count'],
         'Late': s['late_count'],
     } for s in sessions]
@@ -167,40 +176,40 @@ def render_sessions_list_tab(session_service: SessionService):
     # a row that now holds another session
     table_key = (f"sessions_table_{status_filter}_{search}_"
                  f"{st.session_state.get(TABLE_VERSION_KEY, 0)}")
-    event = st.dataframe(
+    event = dataframe(
         table_data,
         width="stretch",
         hide_index=True,
         key=table_key,
         on_select="rerun",
         selection_mode="single-row",
-        column_config={
-            'ID': st.column_config.NumberColumn('ID', width='small'),
-            'Present': st.column_config.NumberColumn('Present', width='small'),
-            'Late': st.column_config.NumberColumn('Late', width='small'),
-        }
+        column_config=column_labels(table_data[0], {
+            'ID': st.column_config.NumberColumn(t('ID'), width='small'),
+            'Present': st.column_config.NumberColumn(t('Present'), width='small'),
+            'Late': st.column_config.NumberColumn(t('Late'), width='small'),
+        })
     )
 
     selected_rows = event.selection.rows if event else []
     if selected_rows and selected_rows[0] < len(sessions):
-        st.markdown("#### ⚡ Session Actions")
+        st.markdown(t("#### ⚡ Session Actions"))
         _render_session_actions(session_service, sessions[selected_rows[0]], show_view=True)
 
 
 def render_create_session_tab(session_service: SessionService):
     """Render the form to create a new session."""
-    st.subheader("➕ Create New Attendance Session")
-    st.caption("Times are the attendance computer's local time. A scheduled session starts by itself "
-               "at its start time (no one needs to be here) and closes by itself at its end time.")
+    st.subheader(t("➕ Create New Attendance Session"))
+    st.caption(t("Times are the attendance computer's local time. A scheduled session starts by itself "
+               "at its start time (no one needs to be here) and closes by itself at its end time."))
 
     user = current_user()
     if not sees_everything(user) and not CourseService().instructor_sections(user['id']):
-        st.info("No sections are linked to your account yet, so you can't create sessions. Ask an "
-                "administrator to set you as the instructor of your sections (Courses & Sections).")
+        st.info(t("No sections are linked to your account yet, so you can't create sessions. Ask an "
+                "administrator to set you as the instructor of your sections (Courses & Sections)."))
         return
 
     # Outside the form, so the section list follows the chosen course
-    st.markdown("**Who is this session for?**")
+    st.markdown(t("**Who is this session for?**"))
     section = _section_picker("create", user=user)
     _section_caption(section)
 
@@ -212,74 +221,74 @@ def render_create_session_tab(session_service: SessionService):
 
         with col1:
             session_name = st.text_input(
-                "Session Name *",
-                placeholder=(f"e.g., {section['course_code']} {section['name']} Lecture 1" if section
-                             else "e.g., CS101 Lecture 1"),
-                help="Name or title for the session"
+                t("Session Name *"),
+                placeholder=(t("e.g., {code} {section} Lecture 1", code=section['course_code'], section=section['name'])
+                             if section else t("e.g., CS101 Lecture 1")),
+                help=t("Name or title for the session")
             )
             if section:
                 course_code = section['course_code']
-                st.text_input("Course Code", value=course_code, disabled=True,
-                              help="Comes from the chosen course")
+                st.text_input(t("Course Code"), value=course_code, disabled=True,
+                              help=t("Comes from the chosen course"))
             else:
                 course_code = st.text_input(
-                    "Course Code",
-                    placeholder="e.g., CS101",
-                    help="Course code or identifier (optional)"
+                    t("Course Code"),
+                    placeholder=t("e.g., CS101"),
+                    help=t("Course code or identifier (optional)")
                 )
             created_by = user['full_name']
-            st.text_input("Created By", value=created_by, disabled=True,
-                          help="The signed-in account creates the session")
+            st.text_input(t("Created By"), value=created_by, disabled=True,
+                          help=t("The signed-in account creates the session"))
             initial_status = st.selectbox(
-                "Initial Status",
+                t("Initial Status"),
                 options=[SessionStatus.SCHEDULED, SessionStatus.ACTIVE],
-                format_func=lambda x: ("Scheduled (starts automatically at the start time)"
-                                       if x == SessionStatus.SCHEDULED else "Active (start now)")
+                format_func=lambda x: (t("Scheduled (starts automatically at the start time)")
+                                       if x == SessionStatus.SCHEDULED else t("Active (start now)"))
             )
 
         with col2:
             # "today" / "now" (not datetime.now()) keep the widgets stable
             # across reruns, so the time picked is the time submitted
-            start_date = st.date_input("Start Date *", value="today")
+            start_date = st.date_input(t("Start Date *"), value="today")
             col_start, col_end = st.columns(2)
             with col_start:
-                start_time_val = st.time_input("Start Time *", value="now", step=300)
+                start_time_val = st.time_input(t("Start Time *"), value="now", step=300)
             with col_end:
                 end_time_val = st.time_input(
-                    "End Time",
+                    t("End Time"),
                     value=None,
                     step=300,
-                    help="Optional. The session closes automatically at this time (same day as the start)."
+                    help=t("Optional. The session closes automatically at this time (same day as the start).")
                 )
 
             late_threshold_minutes = st.number_input(
-                "Late Threshold (Minutes)",
+                t("Late Threshold (Minutes)"),
                 min_value=0,
                 max_value=120,
                 value=15,
                 step=1,
-                help="Minutes after start time before student is considered late"
+                help=t("Minutes after start time before student is considered late")
             )
-            checkout_enabled = st.checkbox("🚪 Check-out at the end", value=False, help=CHECKOUT_HELP)
-            checkout_minutes = st.number_input("Check-out minutes", min_value=1, max_value=60, value=10,
-                                               help="How long before the end time the check-out starts")
+            checkout_enabled = st.checkbox(t("🚪 Check-out at the end"), value=False, help=t(CHECKOUT_HELP))
+            checkout_minutes = st.number_input(t("Check-out minutes"), min_value=1, max_value=60, value=10,
+                                               help=t("How long before the end time the check-out starts"))
 
         notes = st.text_area(
-            "Session Notes",
-            placeholder="Additional details, topic, location, etc. (optional)"
+            t("Session Notes"),
+            placeholder=t("Additional details, topic, location, etc. (optional)")
         )
 
-        st.caption("* Required fields")
+        st.caption(t("* Required fields"))
 
         submitted = st.form_submit_button(
-            "Create Session",
+            t("Create Session"),
             type="primary",
             width="stretch"
         )
 
     if submitted:
         if start_time_val is None:
-            st.error("❌ Start Time is required.")
+            st.error(t("❌ Start Time is required."))
             return
         start_dt = datetime.combine(start_date, start_time_val).replace(second=0, microsecond=0)
         end_dt = datetime.combine(start_date, end_time_val).replace(second=0, microsecond=0) if end_time_val else None
@@ -305,17 +314,17 @@ def render_session_details_tab(
     attendance_service: AttendanceService
 ):
     """Render detailed view of a session with summary and every expected student's status."""
-    st.subheader("🔍 Session Details & Records")
+    st.subheader(t("🔍 Session Details & Records"))
 
     # Session Selector (the overview also has the counts the Delete action needs)
     try:
         sessions = visible_sessions(current_user(), session_service.get_sessions_overview())
     except Exception as e:
         logger.error(f"Error loading sessions: {e}")
-        st.error(f"Failed to load sessions: {e}")
+        st.error(t('Failed to load sessions: {e}', e=e))
         return
     if not sessions:
-        st.info("No sessions available.")
+        st.info(t("No sessions available."))
         return
 
     session_options = {s['id']: f"#{s['id']} - {s['session_name']} ({s['status']})" for s in sessions}
@@ -327,7 +336,7 @@ def render_session_details_tab(
         st.session_state[DETAIL_SELECTOR_KEY] = remembered if remembered in session_options else sessions[0]['id']
 
     selected_id = st.selectbox(
-        "Select Session to Inspect",
+        t("Select Session to Inspect"),
         options=list(session_options.keys()),
         format_func=lambda x: session_options[x],
         key=DETAIL_SELECTOR_KEY
@@ -337,37 +346,37 @@ def render_session_details_tab(
 
     session = next((s for s in sessions if s['id'] == selected_id), None)
     if not session:
-        st.error(f"Session #{selected_id} not found.")
+        st.error(t('Session #{selected_id} not found.', selected_id=selected_id))
         return
 
     # Display Session Info Card
     col_info1, col_info2, col_info3 = st.columns(3)
 
     with col_info1:
-        st.markdown(f"**Session:** {session['session_name']}")
-        st.markdown(f"**Course:** {session['course_code'] or '—'}")
+        st.markdown(t('**Session:** {session_name}', session_name=session['session_name']))
+        st.markdown(t('**Course:** {value}', value=session['course_code'] or '—'))
         if session.get('section_name'):
-            st.markdown(f"**Section:** {session['section_name']}"
+            st.markdown(t("**Section:** {section}", section=session['section_name'])
                         + (f" · {session['instructor_name']}" if session.get('instructor_name') else ""))
         status_color = {
             SessionStatus.ACTIVE: "green",
             SessionStatus.SCHEDULED: "orange",
             SessionStatus.CLOSED: "red"
         }.get(session['status'], "blue")
-        st.markdown(f"**Status:** :{status_color}[**{session['status'].upper()}**]")
+        st.markdown(t('**Status:** :{status_color}[**{upper}**]', status_color=status_color, upper=session['status'].upper()))
 
     with col_info2:
-        st.markdown(f"**Start Time:** {format_datetime(session['start_time'])}")
-        st.markdown(f"**End Time:** {format_datetime(session.get('end_time'))}")
-        st.markdown(f"**Late Cutoff:** {session.get('late_threshold_minutes', 15)} minutes")
+        st.markdown(t('**Start Time:** {format_datetime}', format_datetime=format_datetime(session['start_time'])))
+        st.markdown(t('**End Time:** {format_datetime}', format_datetime=format_datetime(session.get('end_time'))))
+        st.markdown(t('**Late Cutoff:** {late_threshold_minutes} minutes', late_threshold_minutes=session.get('late_threshold_minutes', 15)))
 
     with col_info3:
-        st.markdown(f"**Closed At:** {format_db_timestamp(session.get('closed_at'))}")
-        st.markdown(f"**Created By:** {session.get('created_by') or '—'}")
-        st.markdown(f"**Created At:** {format_db_timestamp(session.get('created_at'))}")
+        st.markdown(t('**Closed At:** {format_db_timestamp}', format_db_timestamp=format_db_timestamp(session.get('closed_at'))))
+        st.markdown(t('**Created By:** {value}', value=session.get('created_by') or '—'))
+        st.markdown(t('**Created At:** {format_db_timestamp}', format_db_timestamp=format_db_timestamp(session.get('created_at'))))
 
     if session.get('notes'):
-        st.markdown(f"**Notes:** {session['notes']}")
+        st.markdown(t('**Notes:** {notes}', notes=session['notes']))
 
     _render_session_actions(session_service, session, show_view=False)
 
@@ -382,44 +391,44 @@ def render_session_details_tab(
         counts = attendance_service.get_session_roster_counts(selected_id)
     except Exception as e:
         logger.error(f"Error loading attendance of session #{selected_id}: {e}")
-        st.error(f"Failed to load attendance: {e}")
+        st.error(t('Failed to load attendance: {e}', e=e))
         return
 
     attended = counts[AttendanceStatus.PRESENT] + counts[AttendanceStatus.LATE]
     rate = f"{attended / counts['expected'] * 100:.0f}%" if counts['expected'] else "—"
 
-    st.markdown("### 📊 Session Summary")
+    st.markdown(t("### 📊 Session Summary"))
     metric_cols = st.columns(6)
-    metric_cols[0].metric("Expected", counts['expected'])
-    metric_cols[1].metric("Present", counts[AttendanceStatus.PRESENT])
-    metric_cols[2].metric("Late", counts[AttendanceStatus.LATE])
-    metric_cols[3].metric("Absent", counts[AttendanceStatus.ABSENT])
-    metric_cols[4].metric("Attendance", rate)
-    metric_cols[5].metric("Left early", attendance_service.count_left_early(selected_id),
-                          help="Checked in, but missed a check-out or spot check. They count as attended.")
+    metric_cols[0].metric(t("Expected"), counts['expected'])
+    metric_cols[1].metric(t("Present"), counts[AttendanceStatus.PRESENT])
+    metric_cols[2].metric(t("Late"), counts[AttendanceStatus.LATE])
+    metric_cols[3].metric(t("Absent"), counts[AttendanceStatus.ABSENT])
+    metric_cols[4].metric(t("Attendance"), rate)
+    metric_cols[5].metric(t("Left early"), attendance_service.count_left_early(selected_id),
+                          help=t("Checked in, but missed a check-out or spot check. They count as attended."))
 
     if session.get('section_id'):
-        roster_note = (f"Expected students: the class list of section **{session['section_name']}** "
-                       f"(students added before the session started), plus anyone marked in it.")
+        roster_note = t("Expected students: the class list of section **{section}** (students added before the "
+                        "session started), plus anyone marked in it.", section=session['section_name'])
     else:
-        roster_note = ("Expected students: every active student registered before the session started, "
-                       "plus anyone marked in it. (This session has no section.)")
+        roster_note = t("Expected students: every active student registered before the session started, "
+                        "plus anyone marked in it. (This session has no section.)")
     if session['status'] != SessionStatus.CLOSED:
-        roster_note += " Until the session closes, **Absent** means *not marked yet*."
+        roster_note += " " + t("Until the session closes, **Absent** means *not marked yet*.")
     st.caption(roster_note)
 
     st.markdown("---")
 
     # Attendance Records Table
-    st.markdown("### 👥 Students")
+    st.markdown(t("### 👥 Students"))
 
     if session.get('section_id') and session['status'] != SessionStatus.SCHEDULED:
         _render_add_unlisted_student(attendance_service, session)
 
     if not counts['expected']:
-        st.info("This section's class list is empty, so nobody is expected in this session. Add students in "
-                "**Courses & Sections**." if session.get('section_id')
-                else "No students are registered yet, so nobody is expected in this session.")
+        st.info(t("This section's class list is empty, so nobody is expected in this session. Add students in "
+                  "**Courses & Sections**.") if session.get('section_id')
+                else t("No students are registered yet, so nobody is expected in this session."))
         return
 
     _render_roster(attendance_service, selected_id, session['status'], counts)
@@ -431,36 +440,38 @@ LEFT_EARLY_LABEL = "🚪 Left early"
 def status_label(row: Dict[str, Any]) -> str:
     """The Status shown for a roster row: Present / Late / Absent, or Left early when flagged."""
     if row.get('left_early') and row['status'] in (AttendanceStatus.PRESENT, AttendanceStatus.LATE):
-        return LEFT_EARLY_LABEL
-    return ATTENDANCE_LABELS.get(row['status'], row['status'])
+        return t(LEFT_EARLY_LABEL)
+    return t(ATTENDANCE_LABELS.get(row['status'], row['status']))
 
 
 def _render_add_unlisted_student(attendance_service: AttendanceService, session: Dict[str, Any]):
     """Mark by hand a student who came but is not on the section's class list (the camera refuses them)."""
-    with st.expander("➕ Mark a student who is not on the class list", key=f"add_unlisted_open_{session['id']}"):
-        st.caption("For a student who attended but isn't on this section's class list. They are added to this "
-                   "session only. To add them to the class list for good, use **Courses & Sections**.")
-        query = st.text_input("Find student", placeholder="Name or student ID",
+    with st.expander(t("➕ Mark a student who is not on the class list"), key=f"add_unlisted_open_{session['id']}"):
+        st.caption(t("For a student who attended but isn't on this section's class list. They are added to this "
+                   "session only. To add them to the class list for good, use **Courses & Sections**."))
+        query = st.text_input(t("Find student"), placeholder=t("Name or student ID"),
                               key=f"add_unlisted_search_{session['id']}").strip()
         if not query:
             return
         found = StudentService().search_students(query, limit=ADD_SEARCH_RESULTS)
         if not found:
-            st.caption("No student found.")
+            st.caption(t("No student found."))
             return
         labels = {s['id']: f"{s['student_id']} - {s['name']}" for s in found}
         col_student, col_status, col_button = st.columns([3, 1, 1], vertical_alignment="bottom")
-        student_db_id = col_student.selectbox("Student", list(labels), format_func=labels.get,
+        student_db_id = col_student.selectbox(t("Student"), list(labels), format_func=labels.get,
                                               key=f"add_unlisted_pick_{session['id']}")
-        status = col_status.selectbox("Status", [AttendanceStatus.PRESENT, AttendanceStatus.LATE],
-                                      format_func=ATTENDANCE_LABELS.get, key=f"add_unlisted_status_{session['id']}")
-        if col_button.button("Mark", key=f"add_unlisted_btn_{session['id']}", type="primary", width="stretch"):
+        status = col_status.selectbox(t("Status"), [AttendanceStatus.PRESENT, AttendanceStatus.LATE],
+                                      format_func=lambda s: t(ATTENDANCE_LABELS[s]),
+                                      key=f"add_unlisted_status_{session['id']}")
+        if col_button.button(t("Mark"), key=f"add_unlisted_btn_{session['id']}", type="primary", width="stretch"):
             try:
                 attendance_service.set_attendance_manually(session['id'], student_db_id, status)
             except Exception as e:
-                st.error(f"❌ {e}")
+                st.error("❌ " + tm(e))
                 return
-            _flash(f"✅ {labels[student_db_id]} marked {ATTENDANCE_LABELS[status]} by hand.")
+            _flash(t("✅ {student} marked {status} by hand.", student=labels[student_db_id],
+                     status=t(ATTENDANCE_LABELS[status])))
             st.session_state[ROSTER_EDIT_VERSION_KEY] = st.session_state.get(ROSTER_EDIT_VERSION_KEY, 0) + 1
             st.rerun()
 
@@ -484,13 +495,13 @@ def _render_roster(
     once and the page redrawn so the counts above follow.
     """
     filter_options = ["all", AttendanceStatus.PRESENT, AttendanceStatus.LATE, AttendanceStatus.ABSENT]
-    filter_labels = {"all": f"All ({counts['expected']:,})"}
-    filter_labels.update({s: f"{ATTENDANCE_LABELS[s]} ({counts[s]:,})" for s in filter_options[1:]})
+    filter_labels = {"all": t("All ({count:,})", count=counts['expected'])}
+    filter_labels.update({s: f"{t(ATTENDANCE_LABELS[s])} ({counts[s]:,})" for s in filter_options[1:]})
 
     col_filter, col_search = st.columns([3, 2])
     with col_filter:
         status_choice = st.segmented_control(
-            "Show",
+            t("Show"),
             options=filter_options,
             default="all",
             required=True,
@@ -499,8 +510,8 @@ def _render_roster(
         )
     with col_search:
         search = st.text_input(
-            "Find a student",
-            placeholder="Name or student ID",
+            t("Find a student"),
+            placeholder=t("Name or student ID"),
             key=f"roster_search_{session_id}"
         )
 
@@ -511,11 +522,11 @@ def _render_roster(
         )
     except Exception as e:
         logger.error(f"Error loading the students of session #{session_id}: {e}")
-        st.error(f"Failed to load the students: {e}")
+        st.error(t('Failed to load the students: {e}', e=e))
         return
 
     if not rows:
-        st.info("No students match.")
+        st.info(t("No students match."))
         return
 
     truncated = len(rows) > ROSTER_MAX_ROWS
@@ -533,25 +544,26 @@ def _render_roster(
         'Liveness': r['liveness_score'],
         'Marked By': marked_by_label(r['marked_by'], r.get('verified_by')),
     } for r in rows]
-    column_config = {
-        'Confidence': st.column_config.NumberColumn('Confidence', format="%.2f"),
-        'Liveness': st.column_config.NumberColumn('Liveness', format="%.2f"),
-    }
+    column_config = column_labels(table[0], {
+        'Confidence': st.column_config.NumberColumn(t('Confidence'), format="%.2f"),
+        'Liveness': st.column_config.NumberColumn(t('Liveness'), format="%.2f"),
+    })
     height = min(38 + 35 * len(rows), 460)
 
     if session_status == SessionStatus.SCHEDULED:
-        st.dataframe(table, width="stretch", hide_index=True, height=height, column_config=column_config,
+        dataframe(table, width="stretch", hide_index=True, height=height, column_config=column_config,
                      placeholder="")
-        st.caption("Attendance can be changed by hand once the session has started.")
+        st.caption(t("Attendance can be changed by hand once the session has started."))
     else:
-        st.caption("✏️ To fix attendance, change a student's **Status** in the table (e.g. Absent → Present). "
-                   "It is saved at once and shown as *Instructor* under Marked By.")
+        st.caption(t("✏️ To fix attendance, change a student's **Status** in the table (e.g. Absent → Present). "
+                   "It is saved at once and shown as *Instructor* under Marked By."))
         # A new key after each save: the editor starts clean on the re-sorted rows
         editor_key = f"roster_editor_{session_id}_{st.session_state.get(ROSTER_EDIT_VERSION_KEY, 0)}"
         column_config['Status'] = st.column_config.SelectboxColumn(
-            'Status', options=list(ATTENDANCE_LABELS.values()) + [LEFT_EARLY_LABEL], required=True
+            t('Status'), options=[t(label) for label in ATTENDANCE_LABELS.values()] + [t(LEFT_EARLY_LABEL)],
+            required=True
         )
-        st.data_editor(
+        data_editor(
             table, width="stretch", hide_index=True, height=height, key=editor_key, placeholder="",
             column_config=column_config,
             disabled=[name for name in table[0] if name != 'Status'],
@@ -562,8 +574,9 @@ def _render_roster(
 
     if truncated:
         total = counts['expected'] if status is None else counts.get(status, 0)
-        shown = f"of {total:,}" if not search.strip() else "matches"
-        st.caption(f"Showing the first {ROSTER_MAX_ROWS:,} {shown} — use the filter or search to find others.")
+        shown = t("of {total:,}", total=total) if not search.strip() else t("matches")
+        st.caption(t('Showing the first {ROSTER_MAX_ROWS:,} {shown} — use the filter or search to '
+                     'find others.', ROSTER_MAX_ROWS=ROSTER_MAX_ROWS, shown=shown))
 
 
 def _save_status_changes(
@@ -573,7 +586,7 @@ def _save_status_changes(
     edited: Dict[int, Dict[str, Any]]
 ):
     """Save Status changes made in the roster editor, then redraw the whole page (counts included)."""
-    status_by_label = {label: status for status, label in ATTENDANCE_LABELS.items()}
+    status_by_label = {t(label): status for status, label in ATTENDANCE_LABELS.items()}
     changed, errors = [], []
     for index, change in edited.items():
         new_label = change.get('Status')
@@ -581,7 +594,7 @@ def _save_status_changes(
             continue
         row = rows[int(index)]
         try:
-            if new_label == LEFT_EARLY_LABEL:      # keeps present / late, adds the flag
+            if new_label == t(LEFT_EARLY_LABEL):      # keeps present / late, adds the flag
                 attendance_service.set_left_early(session_id, row['student_db_id'], True)
             else:
                 new_status = status_by_label.get(new_label)
@@ -594,13 +607,13 @@ def _save_status_changes(
             changed.append(f"{row['name']} → {new_label}")
         except Exception as e:
             logger.error(f"Could not change attendance of {row['name']}: {e}")
-            errors.append(f"{row['name']}: {e}")
+            errors.append(f"{row['name']}: {tm(e)}")
 
     st.session_state[ROSTER_EDIT_VERSION_KEY] = st.session_state.get(ROSTER_EDIT_VERSION_KEY, 0) + 1
     if errors:
-        _flash("❌ Not saved — " + "; ".join(errors), kind="error")
+        _flash(t("❌ Not saved — {errors}", errors="; ".join(errors)), kind="error")
     elif changed:
-        _flash("✅ Saved: " + ", ".join(changed))
+        _flash(t("✅ Saved: {changes}", changes=", ".join(changed)))
     st.rerun(scope="app")
 
 
@@ -614,46 +627,46 @@ def _render_session_actions(session_service: SessionService, session: Dict[str, 
     status = session['status']
 
     st.markdown(f"**#{session_id} — {session['session_name']}** · "
-                f"{STATUS_BADGES.get(status, status)} · {_schedule_text(session)}")
+                f"{t(STATUS_BADGES.get(status, status))} · {_schedule_text(session)}")
 
     cols = st.columns(4)
 
     with cols[0]:
         if status == SessionStatus.SCHEDULED:
-            if st.button("▶️ Start Now", key=f"start_{session_id}", width="stretch", type="primary",
-                         help="Start now. Started after its scheduled time, the session starts fresh: lateness counts from now."):
+            if st.button(t("▶️ Start Now"), key=f"start_{session_id}", width="stretch", type="primary",
+                         help=t("Start now. Started after its scheduled time, the session starts fresh: lateness counts from now.")):
                 handle_activate_session(session_service, session_id)
         elif status == SessionStatus.ACTIVE:
             # Closing is final: a closed session cannot be reopened
-            with st.popover("⏹️ Close", width="stretch"):
+            with st.popover(t("⏹️ Close"), width="stretch"):
                 render_close_session(session, f"close_{session_id}",
                                      lambda: handle_close_session(session_service, session_id))
         else:
-            st.button("✔️ Closed", key=f"closed_{session_id}", width="stretch", disabled=True)
+            st.button(t("✔️ Closed"), key=f"closed_{session_id}", width="stretch", disabled=True)
 
     with cols[1]:
         if show_view:
-            st.button("👁️ View", key=f"view_{session_id}", width="stretch",
+            st.button(t("👁️ View"), key=f"view_{session_id}", width="stretch",
                       on_click=_open_session_details, args=(session_id,))
 
     with cols[2]:
-        if st.button("✏️ Edit", key=f"edit_{session_id}", width="stretch"):
+        if st.button(t("✏️ Edit"), key=f"edit_{session_id}", width="stretch"):
             _edit_session_dialog(session_service, session)
 
     with cols[3]:
         if not sees_everything(current_user()):
-            st.button("🗑️ Delete", key=f"delete_{session_id}", width="stretch", disabled=True,
-                      help="Only an administrator can delete sessions")
+            st.button(t("🗑️ Delete"), key=f"delete_{session_id}", width="stretch", disabled=True,
+                      help=t("Only an administrator can delete sessions"))
         elif status == SessionStatus.ACTIVE:
-            st.button("🗑️ Delete", key=f"delete_{session_id}", width="stretch", disabled=True,
-                      help="Close the session before deleting it")
+            st.button(t("🗑️ Delete"), key=f"delete_{session_id}", width="stretch", disabled=True,
+                      help=t("Close the session before deleting it"))
         else:
-            with st.popover("🗑️ Delete", width="stretch"):
+            with st.popover(t("🗑️ Delete"), width="stretch"):
                 marked = session.get('marked_count', 0)
                 if marked:
-                    st.warning(f"Its {marked} attendance record(s) are deleted too.")
-                st.write("This cannot be undone.")
-                if st.button("Delete session", key=f"confirm_delete_{session_id}", type="primary"):
+                    st.warning(t('Its {marked} attendance record(s) are deleted too.', marked=marked))
+                st.write(t("This cannot be undone."))
+                if st.button(t("Delete session"), key=f"confirm_delete_{session_id}", type="primary"):
                     handle_delete_session(session_service, session_id)
 
 
@@ -661,10 +674,10 @@ def _open_session_details(session_id: int):
     """'View' callback: runs before the rerun, so the details tab opens on this session."""
     st.session_state['selected_session_id'] = session_id
     st.session_state[DETAIL_SELECTOR_KEY] = session_id
-    st.session_state[TABS_KEY] = TAB_DETAILS
+    st.session_state[TABS_KEY] = t(TAB_DETAILS)
 
 
-@st.dialog("✏️ Edit Session")
+@st.dialog(t("✏️ Edit Session"))
 def _edit_session_dialog(session_service: SessionService, session: Dict[str, Any]):
     """Edit a session, whatever its status. Changing its start time or late threshold re-grades its marks."""
     status = session['status']
@@ -672,37 +685,37 @@ def _edit_session_dialog(session_service: SessionService, session: Dict[str, Any
     end_dt = parse_session_datetime(session['end_time'], "end_time") if session.get('end_time') else None
 
     if status != SessionStatus.SCHEDULED:
-        st.caption("Changing the start time or late threshold re-checks who was present or late. "
-                   + ("The session stays closed." if status == SessionStatus.CLOSED else ""))
+        st.caption(t("Changing the start time or late threshold re-checks who was present or late.")
+                   + (" " + t("The session stays closed.") if status == SessionStatus.CLOSED else ""))
 
     section = _section_picker(f"edit_{session['id']}", session, user=current_user())
     section_id = section['id'] if section else None
     if section_id != session.get('section_id') and status != SessionStatus.SCHEDULED:
-        st.warning("Changing the section changes who is expected - and counted absent - in this session.")
+        st.warning(t("Changing the section changes who is expected - and counted absent - in this session."))
 
     with st.form(f"edit_session_form_{session['id']}"):
-        session_name = st.text_input("Session Name *", value=session['session_name'])
+        session_name = st.text_input(t("Session Name *"), value=session['session_name'])
         if section:
             course_code = section['course_code']
-            st.text_input("Course Code", value=course_code, disabled=True, help="Comes from the chosen course")
+            st.text_input(t("Course Code"), value=course_code, disabled=True, help=t("Comes from the chosen course"))
         else:
-            course_code = st.text_input("Course Code", value=session['course_code'] or "")
-        start_date = st.date_input("Start Date", value=start_dt.date())
+            course_code = st.text_input(t("Course Code"), value=session['course_code'] or "")
+        start_date = st.date_input(t("Start Date"), value=start_dt.date())
         col_start, col_end = st.columns(2)
         with col_start:
-            start_time_val = st.time_input("Start Time", value=start_dt.time(), step=300)
+            start_time_val = st.time_input(t("Start Time"), value=start_dt.time(), step=300)
         with col_end:
-            end_time_val = st.time_input("End Time", value=end_dt.time() if end_dt else None, step=300,
-                                         help="Optional; clear it for no end time")
-        late_threshold = st.number_input("Late Threshold (Minutes)", min_value=0, max_value=120,
+            end_time_val = st.time_input(t("End Time"), value=end_dt.time() if end_dt else None, step=300,
+                                         help=t("Optional; clear it for no end time"))
+        late_threshold = st.number_input(t("Late Threshold (Minutes)"), min_value=0, max_value=120,
                                          value=int(session.get('late_threshold_minutes') or 15))
         col_checkout, col_minutes = st.columns(2)
-        checkout_enabled = col_checkout.checkbox("🚪 Check-out at the end",
-                                                 value=bool(session.get('checkout_enabled')), help=CHECKOUT_HELP)
-        checkout_minutes = col_minutes.number_input("Check-out minutes", min_value=1, max_value=60,
+        checkout_enabled = col_checkout.checkbox(t("🚪 Check-out at the end"),
+                                                 value=bool(session.get('checkout_enabled')), help=t(CHECKOUT_HELP))
+        checkout_minutes = col_minutes.number_input(t("Check-out minutes"), min_value=1, max_value=60,
                                                     value=int(session.get('checkout_minutes') or 10))
-        notes = st.text_area("Session Notes", value=session.get('notes') or "")
-        submitted = st.form_submit_button("Save Changes", type="primary", width="stretch")
+        notes = st.text_area(t("Session Notes"), value=session.get('notes') or "")
+        submitted = st.form_submit_button(t("Save Changes"), type="primary", width="stretch")
 
     if not submitted:
         return
@@ -717,7 +730,7 @@ def _edit_session_dialog(session_service: SessionService, session: Dict[str, Any
     elif section_id is not None:
         changes['section_id'] = section_id
     if start_time_val is None:
-        st.error("❌ Start Time is required.")
+        st.error(t("❌ Start Time is required."))
         return
     new_start = datetime.combine(start_date, start_time_val)
     changes['start_time'] = new_start.strftime(DB_DATETIME_FORMAT)
@@ -731,27 +744,27 @@ def _edit_session_dialog(session_service: SessionService, session: Dict[str, Any
         if new_end != end_dt:
             # An open session given a past end time would close at once
             if status != SessionStatus.CLOSED and new_end <= datetime.now():
-                st.error("❌ The end time has already passed. To end the session now, close it instead.")
+                st.error(t("❌ The end time has already passed. To end the session now, close it instead."))
                 return
             changes['end_time'] = new_end.strftime(DB_DATETIME_FORMAT)
 
     if not session_name.strip():
-        st.error("❌ Session Name is required.")
+        st.error(t("❌ Session Name is required."))
         return
 
     try:
         session_service.update_session(session['id'], **changes)
     except (InvalidSessionDataError, InvalidSessionStateError, SessionNotFoundError) as e:
-        st.error(f"❌ Cannot save: {e}")
+        st.error(t('❌ Cannot save: {e}', e=e))
         return
     except Exception as e:
         logger.error(f"Error updating session #{session['id']}: {e}")
-        st.error(f"❌ Failed to save: {e}")
+        st.error(t('❌ Failed to save: {e}', e=e))
         return
 
     logger.info(f"Session #{session['id']} edited via UI")
     _apply_schedule(session_service)  # a start time moved into the past starts it now
-    _flash(f"✅ Session #{session['id']} saved." + _overlap_note(
+    _flash(t("✅ Session #{id} saved.", id=session['id']) + _overlap_note(
         session_service, changes.get('start_time', session['start_time']),
         changes.get('end_time', None if changes.get('clear_end_time') else session.get('end_time')),
         course_code, session['id'], section_id))
@@ -780,13 +793,13 @@ def handle_create_session(
     """Handle creating a new session through SessionService."""
     try:
         if not session_name or not session_name.strip():
-            st.error("❌ Session Name is required.")
+            st.error(t("❌ Session Name is required."))
             return
         if end_dt is not None and end_dt <= start_dt:
-            st.error("❌ The end time must be after the start time.")
+            st.error(t("❌ The end time must be after the start time."))
             return
         if end_dt is not None and end_dt <= datetime.now():
-            st.error("❌ The end time has already passed.")
+            st.error(t("❌ The end time has already passed."))
             return
 
         start_time = start_dt.strftime(DB_DATETIME_FORMAT)
@@ -807,13 +820,14 @@ def handle_create_session(
         )
 
         logger.info(f"Session created via UI: ID {session_id}")
-        message = f"✅ Session **{session_name.strip()}** created (ID: #{session_id})."
+        message = t("✅ Session **{name}** created (ID: #{id}).", name=session_name.strip(), id=session_id)
         if status == SessionStatus.SCHEDULED:
             if start_dt <= datetime.now():
                 _apply_schedule(session_service)
-                message += " Its start time has passed, so it started right away."
+                message += " " + t("Its start time has passed, so it started right away.")
             else:
-                message += f" It starts automatically {format_datetime(start_time)} ({_relative(start_dt)})."
+                message += " " + t("It starts automatically {when} ({relative}).",
+                                   when=format_datetime(start_time), relative=_relative(start_dt))
         message += _overlap_note(session_service, start_time, end_time, course_code, session_id, section_id)
         _flash(message)
         st.session_state['selected_session_id'] = session_id
@@ -821,10 +835,10 @@ def handle_create_session(
         st.rerun()
 
     except InvalidSessionDataError as e:
-        st.error(f"❌ Invalid session data: {e}")
+        st.error(t('❌ Invalid session data: {e}', e=e))
         logger.warning(f"Invalid session data in UI: {e}")
     except Exception as e:
-        st.error(f"❌ Failed to create session: {e}")
+        st.error(t('❌ Failed to create session: {e}', e=e))
         logger.error(f"Error creating session: {e}")
 
 
@@ -833,12 +847,12 @@ def handle_activate_session(session_service: SessionService, session_id: int):
     try:
         session_service.activate_session(session_id)
         logger.info(f"Session #{session_id} activated via UI")
-        _flash(f"✅ Session #{session_id} started.")
+        _flash(t("✅ Session #{id} started.", id=session_id))
         st.rerun()
     except (InvalidSessionStateError, SessionNotFoundError) as e:
-        st.error(f"❌ Cannot activate session: {e}")
+        st.error(t('❌ Cannot activate session: {e}', e=e))
     except Exception as e:
-        st.error(f"❌ Error activating session: {e}")
+        st.error(t('❌ Error activating session: {e}', e=e))
 
 
 def handle_close_session(session_service: SessionService, session_id: int):
@@ -846,12 +860,12 @@ def handle_close_session(session_service: SessionService, session_id: int):
     try:
         session_service.close_session(session_id)
         logger.info(f"Session #{session_id} closed via UI")
-        _flash(f"✅ Session #{session_id} closed.")
+        _flash(t("✅ Session #{id} closed.", id=session_id))
         st.rerun()
     except (InvalidSessionStateError, SessionNotFoundError) as e:
-        st.error(f"❌ Cannot close session: {e}")
+        st.error(t('❌ Cannot close session: {e}', e=e))
     except Exception as e:
-        st.error(f"❌ Error closing session: {e}")
+        st.error(t('❌ Error closing session: {e}', e=e))
 
 
 def handle_delete_session(session_service: SessionService, session_id: int):
@@ -859,13 +873,13 @@ def handle_delete_session(session_service: SessionService, session_id: int):
     try:
         session_service.delete_session(session_id)
         logger.info(f"Session #{session_id} deleted via UI")
-        _flash(f"🗑️ Session #{session_id} deleted.")
+        _flash(t("🗑️ Session #{id} deleted.", id=session_id))
         st.session_state[TABLE_VERSION_KEY] = st.session_state.get(TABLE_VERSION_KEY, 0) + 1
         st.rerun()
     except (InvalidSessionStateError, SessionNotFoundError) as e:
-        st.error(f"❌ Cannot delete session: {e}")
+        st.error(t('❌ Cannot delete session: {e}', e=e))
     except Exception as e:
-        st.error(f"❌ Error deleting session: {e}")
+        st.error(t('❌ Error deleting session: {e}', e=e))
 
 
 # ============================================================================
@@ -891,8 +905,8 @@ def _section_picker(key: str, session: Optional[Dict[str, Any]] = None,
         if current:
             sections.append(current)
     if not sections:
-        st.caption("No sections yet: every student is expected. To take attendance for one class only, "
-                   "create its course, section and class list in **Courses & Sections**.")
+        st.caption(t("No sections yet: every student is expected. To take attendance for one class only, "
+                   "create its course, section and class list in **Courses & Sections**."))
         return None
 
     courses = {}
@@ -902,20 +916,20 @@ def _section_picker(key: str, session: Optional[Dict[str, Any]] = None,
     current_course = next((s['course_id'] for s in sections if s['id'] == current_id), course_options[0])
     col_course, col_section = st.columns(2)
     course_id = col_course.selectbox(
-        "Course", course_options, index=course_options.index(current_course),
-        format_func=lambda c: "— No section (every student) —" if c == NO_SECTION else courses[c],
+        t("Course"), course_options, index=course_options.index(current_course),
+        format_func=lambda c: t("— No section (every student) —") if c == NO_SECTION else courses[c],
         key=f"{key}_course",
     )
     if course_id == NO_SECTION:
-        col_section.selectbox("Section", ["—"], disabled=True, key=f"{key}_no_section")
+        col_section.selectbox(t("Section"), ["—"], disabled=True, key=f"{key}_no_section")
         return None
     by_id = {s['id']: s for s in sections if s['course_id'] == course_id}
     ids = sorted(by_id, key=lambda i: by_id[i]['name'].lower())
     section_id = col_section.selectbox(
-        "Section", ids, index=ids.index(current_id) if current_id in ids else 0,
-        format_func=lambda i: (f"{by_id[i]['name']} · {by_id[i]['instructor_name'] or 'no instructor'} · "
-                               f"{by_id[i]['student_count']:,} students"
-                               + ("" if by_id[i]['is_active'] else " (inactive)")),
+        t("Section"), ids, index=ids.index(current_id) if current_id in ids else 0,
+        format_func=lambda i: (f"{by_id[i]['name']} · {by_id[i]['instructor_name'] or t('no instructor')} · "
+                               + t("{count:,} students", count=by_id[i]['student_count'])
+                               + ("" if by_id[i]['is_active'] else " " + t("(inactive)"))),
         key=f"{key}_section_{course_id}",
     )
     return by_id[section_id]
@@ -923,14 +937,13 @@ def _section_picker(key: str, session: Optional[Dict[str, Any]] = None,
 
 def _section_caption(section: Optional[Dict[str, Any]]):
     if section is None:
-        st.caption("👥 No section: every active student is expected, and the camera can mark anyone.")
+        st.caption(t("👥 No section: every active student is expected, and the camera can mark anyone."))
     elif not section['student_count']:
-        st.warning(f"⚠️ The class list of {section['course_code']} / {section['name']} is empty: nobody would "
-                   f"be expected. Add its students in **Courses & Sections** first.")
+        st.warning(t('⚠️ The class list of {course_code} / {name} is empty: nobody would be expected. '
+                     'Add its students in **Courses & Sections** first.', course_code=section['course_code'], name=section['name']))
     else:
-        st.caption(f"👥 Only the **{section['student_count']:,}** students on the class list of "
-                   f"{section['course_code']} / {section['name']} are expected, and only they are marked "
-                   f"by the camera.")
+        st.caption(t('👥 Only the **{student_count:,}** students on the class list of {course_code} / '
+                     '{name} are expected, and only they are marked by the camera.', student_count=section['student_count'], course_code=section['course_code'], name=section['name']))
 
 
 def _apply_schedule(session_service: SessionService):
@@ -986,8 +999,9 @@ def _overlap_note(
     if not overlapping:
         return ""
     others = ", ".join(f"#{s['id']} {s['session_name']}" for s in overlapping[:3])
-    what = "session of this section" if section_id is not None else f"{course_code.strip()} session"
-    return f" ⚠️ Overlaps another open {what}: {others}."
+    if section_id is not None:
+        return " " + t("⚠️ Overlaps another open session of this section: {others}.", others=others)
+    return " " + t("⚠️ Overlaps another open {course} session: {others}.", course=course_code.strip(), others=others)
 
 
 def _schedule_text(session: Dict[str, Any]) -> str:
@@ -999,25 +1013,27 @@ def _schedule_text(session: Dict[str, Any]) -> str:
     except InvalidSessionDataError:
         return ""
     if status == SessionStatus.SCHEDULED:
-        return f"starts automatically {start_dt:%Y-%m-%d %H:%M} ({_relative(start_dt)})"
+        return t("starts automatically {when} ({relative})", when=f"{start_dt:%Y-%m-%d %H:%M}",
+                 relative=_relative(start_dt))
     if status == SessionStatus.ACTIVE:
         if end_dt:
-            return f"closes automatically {end_dt:%Y-%m-%d %H:%M} ({_relative(end_dt)})"
-        return "no end time — close it when the class ends"
-    return f"closed {format_db_timestamp(session.get('closed_at'))}"
+            return t("closes automatically {when} ({relative})", when=f"{end_dt:%Y-%m-%d %H:%M}",
+                     relative=_relative(end_dt))
+        return t("no end time — close it when the class ends")
+    return t("closed {when}", when=format_db_timestamp(session.get('closed_at')))
 
 
 def _relative(moment: datetime) -> str:
     """'in 25 min', 'in 2 h 5 min', 'in 3 days' (or 'now')."""
     seconds = (moment - datetime.now()).total_seconds()
     if seconds < 60:
-        return "now"
+        return t("now")
     minutes = int(seconds // 60)
     if minutes < 60:
-        return f"in {minutes} min"
+        return t("in {minutes} min", minutes=minutes)
     if minutes < 24 * 60:
-        return f"in {minutes // 60} h {minutes % 60} min"
-    return f"in {minutes // (24 * 60)} days"
+        return t("in {hours} h {minutes} min", hours=minutes // 60, minutes=minutes % 60)
+    return t("in {days} days", days=minutes // (24 * 60))
 
 
 def format_datetime(dt_string: Optional[str]) -> str:

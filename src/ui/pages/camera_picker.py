@@ -13,6 +13,7 @@ from src.computer_vision.camera_devices import (
     list_camera_devices, load_saved_camera, save_camera,
 )
 from src.utils.logger import get_logger
+from src.utils.i18n import t
 
 logger = get_logger(__name__)
 
@@ -31,7 +32,7 @@ def camera_labels(devices: List[CameraDevice]) -> Dict[CameraDevice, str]:
         if total[device.name] > 1:
             label += f" ({seen[device.name]})"
         if is_virtual_camera(device.name):
-            label += " - phone / virtual"
+            label += t(" - phone / virtual")
         labels[device] = label
     return labels
 
@@ -40,11 +41,11 @@ def picker_options(devices: List[CameraDevice], saved: Optional[SavedCamera]) ->
     """{option: text}, starting with Automatic, then the cameras; a picked camera that is gone stays listed."""
     automatic = automatic_camera(devices)
     options: Dict[object, str] = {
-        AUTOMATIC: f"Automatic ({automatic.name})" if automatic else "Automatic"
+        AUTOMATIC: t("Automatic ({name})", name=automatic.name) if automatic else t("Automatic")
     }
     options.update(camera_labels(devices))
     if saved and find_saved_camera(devices, saved) is None:
-        options[MISSING] = f"{saved.name} - not connected"
+        options[MISSING] = t("{name} - not connected", name=saved.name)
     return options
 
 
@@ -58,10 +59,10 @@ def render_camera_picker(key: str, disabled: bool = False) -> None:
     """
     devices = list_camera_devices()   # takes milliseconds, so a camera plugged in shows up at once
     if devices is None:
-        st.caption("📷 The camera list is not available here; the default camera is used.")
+        st.caption(t("📷 The camera list is not available here; the default camera is used."))
         return
     if not devices:
-        st.warning("📷 No camera found. Plug one in.")
+        st.warning(t("📷 No camera found. Plug one in."))
         return
 
     saved = load_saved_camera()
@@ -76,13 +77,13 @@ def render_camera_picker(key: str, disabled: bool = False) -> None:
         st.session_state[key] = current
 
     st.selectbox(
-        "📷 Camera", list(options), format_func=options.get, key=key, disabled=disabled,
+        t("📷 Camera"), list(options), format_func=options.get, key=key, disabled=disabled,
         on_change=_save_choice, args=(key,),
-        help="Stop the camera to change this." if disabled else
-             "Which camera to use. Automatic takes the first real camera and skips phones linked to this PC.",
+        help=t("Stop the camera to change this.") if disabled else
+             t("Which camera to use. Automatic takes the first real camera and skips phones linked to this PC."),
     )
     if current == MISSING:
-        st.warning(f"The chosen camera '{saved.name}' is not connected. Plug it in or choose another one.")
+        st.warning(t("The chosen camera '{name}' is not connected. Plug it in or choose another one.", name=saved.name))
 
 
 def _save_choice(key: str) -> None:
@@ -95,4 +96,4 @@ def _save_choice(key: str) -> None:
         logger.info(f"Camera choice saved: {'automatic' if choice == AUTOMATIC else choice.name}")
     except Exception as e:
         logger.error(f"Could not save the camera choice: {e}")
-        st.toast(f"Could not save the camera choice: {e}", icon="❌")
+        st.toast(t('Could not save the camera choice: {e}', e=e), icon="❌")

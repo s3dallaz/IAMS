@@ -24,7 +24,8 @@ HTTP API on 127.0.0.1 (the only way in):
     GET  /status.json   engine state, frame rates and the latest result
     GET  /health        same as status (used while starting)
     POST /settings      {"require_liveness", "require_head_turn",
-                         "cooldown_seconds", "head_turn_angle"}  (token required)
+                         "cooldown_seconds", "head_turn_angle",
+                         "language"}  (token required)
     POST /stop          stop the engine (token required)
 
 Started by engine_client.EngineController:
@@ -58,6 +59,8 @@ from src.services.real_time_attendance_service import (
     RealTimeAttendanceManager,
     RealTimeAttendanceResult,
 )
+from src.realtime import text_render
+from src.utils.i18n import ENGLISH, is_rtl, set_language_provider, t, tv
 from src.utils.logger import get_logger
 from src.utils.performance_timer import get_timer, log_performance_summary, time_operation
 
@@ -85,56 +88,65 @@ def instruction_bar(result: RealTimeAttendanceResult, last_mark: Optional[Dict[s
     nothing. open_check: the kind of check now running ('checkout' / 'spot').
     """
     if last_mark and now - last_mark["time"] < MARK_BANNER_SECONDS:
-        return f"MARKED: {last_mark['name']} ({last_mark['status']})", GREEN
+        return tv("MARKED: {name} ({status})", name=last_mark['name'], status=t(last_mark['status'])), GREEN
     if result.multiple_faces:
-        return "Multiple faces - please step up one at a time", ORANGE
+        return t("Multiple faces - please step up one at a time"), ORANGE
     if not result.processed_faces:
         if open_check:
-            return f"{CHECK_TITLES.get(open_check, 'CHECK')} - everyone please show your face", ORANGE
+            return tv("{get} - everyone please show your face", get=t(CHECK_TITLES.get(open_check, 'CHECK'))), ORANGE
         return None, None
     face = result.processed_faces[0]
     if face.reason.startswith(SPOOF_RECHECK_PREFIX):
         # "...: look straight at the camera and hold still (8s)" -> "(8s)"
-        return f"Rechecking: face camera, hold still {face.reason.rsplit(' ', 1)[-1]}", ORANGE
+        return tv("Rechecking: face camera, hold still {value}", value=face.reason.rsplit(' ', 1)[-1]), ORANGE
     if face.reason.startswith("Spoof suspected"):
-        return "SPOOF SUSPECTED - photo / screen detected", RED
+        return t("SPOOF SUSPECTED - photo / screen detected"), RED
     if not face.is_recognized:
-        return "Unknown person - not enrolled", RED
+        return t("Unknown person - not enrolled"), RED
     name = face.student_name or face.identity
     if face.already_marked:
-        return f"{name} - already marked", BLUE
+        return tv("{name} - already marked", name=name), BLUE
     if face.not_in_class:
-        return f"{name} - NOT IN THIS CLASS (not marked)", ORANGE
+        return tv("{name} - NOT IN THIS CLASS (not marked)", name=name), ORANGE
     if face.liveness_state == LivenessState.LIVE:
-        return f"{name} - verifying...", YELLOW
+        return tv("{name} - verifying...", name=name), YELLOW
     parts = []
     if face.blink_count < face.min_blinks_required:
-        times = "time" if face.min_blinks_required == 1 else "times"
-        parts.append(f"Blink {face.min_blinks_required} {times} ({face.blink_count}/{face.min_blinks_required})")
+        if face.min_blinks_required == 1:
+            parts.append(tv("Blink 1 time ({done}/1)", done=face.blink_count))
+        elif face.min_blinks_required == 2:   # Arabic has its own word for "twice"
+            parts.append(tv("Blink 2 times ({done}/2)", done=face.blink_count))
+        else:
+            parts.append(tv("Blink {count} times ({done}/{count})",
+                            count=face.min_blinks_required, done=face.blink_count))
     if face.challenge_type != "none" and face.challenge_state != "completed":
         direction = "LEFT" if face.challenge_type == "turn_left" else "RIGHT"
-        parts.append(f"Turn head {direction}")
+        parts.append(tv("Turn head {direction}", direction=t(direction)))
     if not parts:
-        return f"{name} - checking...", YELLOW
-    text = f"{name}: " + " + ".join(parts)
+        return tv("{name} - checking...", name=name), YELLOW
+    text = tv("{name}: {steps}", name=name, steps=" + ".join(parts))
     if face.challenge_seconds_left is not None:
-        text += f"  ({int(np.ceil(face.challenge_seconds_left))}s)"
+        text += "  " + tv("({seconds}s)", seconds=int(np.ceil(face.challenge_seconds_left)))
     return text, YELLOW
 
 
 def gallery_loading_texts(progress: Optional[Tuple[int, int]]) -> Tuple[str, str]:
     """(video bar text, status panel text) while the gallery loads; progress is (done, total) samples."""
     if not progress or not progress[1]:
-        return "Loading students - please wait", "Loading the student gallery..."
+        return t("Loading students - please wait"), "Loading the student gallery..."
     done, total = progress
     percent = done * 100 // total
-    return (f"Loading students {percent}% - please wait",
+    return (tv("Loading students {percent}% - please wait", percent=percent),
             f"Loading the student gallery: {percent}% ({done:,} / {total:,} face samples not prepared yet). "
             f"Student Registry → Prepare recognition data avoids this wait.")
 
 
-def draw_preview(frame: np.ndarray, text: Optional[str], color) -> np.ndarray:
-    """Mirror the frame (like a mirror / front camera) and draw the instruction bar."""
+def draw_preview(frame: np.ndarray, text: Optional[str], color, rtl: bool = False) -> np.ndarray:
+    """
+    Mirror the frame (like a mirror / front camera) and draw the instruction
+    bar. rtl: Arabic text, right-aligned with the colour mark on the right
+    (drawn by text_render: cv2.putText has Latin letters only).
+    """
     view = cv2.flip(frame, 1)
     if text:
         h, w = view.shape[:2]
@@ -142,10 +154,15 @@ def draw_preview(frame: np.ndarray, text: Optional[str], color) -> np.ndarray:
         # Darken only the bar strip (blending the whole frame cost ~10 ms)
         strip = view[h - bar_h:h]
         strip[:] = (strip * 0.35 + 13).astype(np.uint8)
-        scale = bar_h / 55.0
-        cv2.rectangle(view, (0, h - bar_h), (8, h), color, -1)
-        cv2.putText(view, text, (18, h - bar_h // 3), cv2.FONT_HERSHEY_SIMPLEX,
-                    scale, WHITE, max(1, int(scale * 2)), cv2.LINE_AA)
+        if rtl:
+            cv2.rectangle(view, (w - 8, h - bar_h), (w, h), color, -1)
+            text_render.draw_text(view, text, int(bar_h * 0.5), right=w - 18, middle_y=h - bar_h // 2,
+                                  max_width=w - 36, color=WHITE)
+        else:
+            scale = bar_h / 55.0
+            cv2.rectangle(view, (0, h - bar_h), (8, h), color, -1)
+            cv2.putText(view, text, (18, h - bar_h // 3), cv2.FONT_HERSHEY_SIMPLEX,
+                        scale, WHITE, max(1, int(scale * 2)), cv2.LINE_AA)
     return view
 
 
@@ -157,6 +174,10 @@ class VisionEngine:
         self.camera_index = camera_index
         self.settings = dict(settings)
         self._stop = threading.Event()
+        # The video bar's language ("language" in the settings, changed live
+        # by the page); Arabic only when its fonts can be drawn
+        self._arabic_ok = text_render.available()
+        set_language_provider(self._language)
 
         self._frame_cond = threading.Condition()
         self._jpeg: Optional[bytes] = None
@@ -184,6 +205,10 @@ class VisionEngine:
     @property
     def stopped(self) -> bool:
         return self._stop.is_set()
+
+    def _language(self) -> str:
+        lang = self.settings.get("language", ENGLISH)
+        return lang if lang == ENGLISH or self._arabic_ok else ENGLISH
 
     def update_settings(self, settings: Dict[str, Any]) -> None:
         self.settings.update(settings)
@@ -288,7 +313,7 @@ class VisionEngine:
                     result, color = None, BLUE
                     text, loading_status = gallery_loading_texts(self._gallery_progress)
                 with time_operation("preview_encode"):
-                    view = draw_preview(frame, text, color)
+                    view = draw_preview(frame, text, color, rtl=is_rtl())
                     ok, jpeg = cv2.imencode(".jpg", view, [cv2.IMWRITE_JPEG_QUALITY, JPEG_QUALITY])
                 if ok:
                     self._publish_frame(jpeg.tobytes())

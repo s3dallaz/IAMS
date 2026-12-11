@@ -21,16 +21,17 @@ from src.computer_vision.liveness_detector import (
     ChallengeState
 )
 from src.utils.logger import get_logger
+from src.utils.i18n import t, tm
 
 logger = get_logger(__name__)
 
 
 def render_liveness_test():
     """Render the Liveness Detection Test page."""
-    st.title("🔍 Liveness Detection Test")
-    st.caption("Phase 3C: Active Challenge-Response Anti-Spoofing")
+    st.title(t("🔍 Liveness Detection Test"))
+    st.caption(t("Phase 3C: Active Challenge-Response Anti-Spoofing"))
     
-    st.markdown("""
+    st.markdown(t("""
     This page demonstrates liveness detection with active challenges.
     The system will:
     1. Start camera once (stays open for multiple tests)
@@ -40,47 +41,47 @@ def render_liveness_test():
     5. Verify you complete BOTH requirements
     6. **Take as long as you need - NO TIME LIMIT**
     7. Allow multiple people to test without restarting camera
-    """)
+    """))
     
     st.markdown("---")
     
     # Configuration sidebar
     with st.sidebar:
-        st.subheader("⚙️ Configuration")
+        st.subheader(t("⚙️ Configuration"))
         
         enable_challenges = st.checkbox(
-            "Enable Active Challenges",
+            t("Enable Active Challenges"),
             value=True,
-            help="Require head-turn challenges for liveness verification"
+            help=t("Require head-turn challenges for liveness verification")
         )
         
         require_challenge = st.checkbox(
-            "Require Challenge Completion",
+            t("Require Challenge Completion"),
             value=True,
-            help="Must complete challenge to pass liveness check",
+            help=t("Must complete challenge to pass liveness check"),
             disabled=not enable_challenges
         )
         
         head_turn_angle = st.slider(
-            "Head Turn Angle (degrees)",
+            t("Head Turn Angle (degrees)"),
             min_value=15.0,
             max_value=40.0,
             value=25.0,
             step=5.0,
-            help="Required head rotation angle"
+            help=t("Required head rotation angle")
         )
         
         min_blinks = st.number_input(
-            "Minimum Blinks Required",
+            t("Minimum Blinks Required"),
             min_value=0,
             max_value=5,
             value=1,
-            help="Minimum blinks needed for liveness"
+            help=t("Minimum blinks needed for liveness")
         )
         
         st.markdown("---")
-        st.subheader("ℹ️ Instructions")
-        st.markdown("""
+        st.subheader(t("ℹ️ Instructions"))
+        st.markdown(t("""
         1. Click **Start Camera** (only needed once)
         2. Click **Start/Reset Test** to begin
         3. Position your face in frame
@@ -91,7 +92,7 @@ def render_liveness_test():
         8. Test completes when BOTH requirements met
         9. Click **Start/Reset Test** for next person
         10. Click **Stop Camera** when completely done
-        """)
+        """))
     
     # Initialize session state
     # Camera session (long-lived, persistent)
@@ -125,7 +126,7 @@ def render_liveness_test():
     # This prevents startup delay - models load once at page start
     if not st.session_state.detectors_initialized and not st.session_state.detectors_initializing:
         st.session_state.detectors_initializing = True
-        with st.spinner("Initializing detection models..."):
+        with st.spinner(t("Initializing detection models...")):
             start_init = time.perf_counter()
             
             if st.session_state.face_detector is None:
@@ -147,10 +148,10 @@ def render_liveness_test():
     
     with col1:
         if not st.session_state.camera_active:
-            if st.button("📹 Start Camera", width="stretch"):
+            if st.button(t("📹 Start Camera"), width="stretch"):
                 # Detectors should already be initialized at page load
                 if not st.session_state.detectors_initialized:
-                    st.warning("⏳ Detectors still initializing, please wait...")
+                    st.warning(t("⏳ Detectors still initializing, please wait..."))
                     st.rerun()
                     return
                 
@@ -159,7 +160,7 @@ def render_liveness_test():
                     try:
                         st.session_state.camera_manager = create_camera()
                     except CameraNotFoundError as e:
-                        st.error(f"❌ {e}")
+                        st.error("❌ " + tm(e))
                         return
                 
                 # Try to open camera - should be fast
@@ -170,7 +171,7 @@ def render_liveness_test():
                     st.session_state.camera_active = True
                     st.rerun()
                 else:
-                    st.error("❌ Failed to open camera")
+                    st.error(t("❌ Failed to open camera"))
                     st.session_state.camera_manager = None
         else:
             # Camera is running - show Start/Reset Test button
@@ -178,7 +179,7 @@ def render_liveness_test():
             if st.button(button_label, disabled=st.session_state.test_active, width="stretch"):
                 # Ensure detectors are ready
                 if not st.session_state.detectors_initialized:
-                    st.warning("Detectors not ready yet, please wait...")
+                    st.warning(t("Detectors not ready yet, please wait..."))
                     return
                 
                 st.session_state.test_active = True
@@ -192,7 +193,7 @@ def render_liveness_test():
     
     with col2:
         if st.session_state.camera_active:
-            if st.button("⏹️ Stop Camera", width="stretch"):
+            if st.button(t("⏹️ Stop Camera"), width="stretch"):
                 # Stop camera session completely
                 st.session_state.camera_active = False
                 st.session_state.test_active = False
@@ -219,11 +220,11 @@ def render_liveness_test():
             min_blinks=min_blinks
         )
     else:
-        st.info("👆 Click 'Start Camera' to begin")
+        st.info(t("👆 Click 'Start Camera' to begin"))
         
         # Display warning about limitations
-        with st.expander("⚠️ Important Security Notice"):
-            st.warning("""
+        with st.expander(t("⚠️ Important Security Notice")):
+            st.warning(t("""
             **Phase 3C Limitations:**
             
             This active liveness implementation provides protection against:
@@ -243,7 +244,7 @@ def render_liveness_test():
             - Implement 3D depth sensing
             - Use multiple challenge types
             - Combine with additional biometric factors
-            """)
+            """))
 
 
 def _run_liveness_detection(
@@ -279,7 +280,7 @@ def _run_liveness_detection(
     try:
         # Camera should already be open from Start Camera button
         if not camera.is_open():
-            video_placeholder.error("❌ Camera is not open")
+            video_placeholder.error(t("❌ Camera is not open"))
             return
         
         # CONTINUOUS FRAME PROCESSING LOOP
@@ -299,7 +300,7 @@ def _run_liveness_detection(
             
             if not success or frame is None:
                 # Frame read failed - display warning but continue
-                video_placeholder.warning("⚠️ Failed to read frame - camera remains active")
+                video_placeholder.warning(t("⚠️ Failed to read frame - camera remains active"))
                 time.sleep(0.05)
                 continue
             
@@ -471,7 +472,7 @@ def _run_liveness_detection(
             st.rerun()
         
     except Exception as e:
-        video_placeholder.error(f"❌ Error during liveness detection: {e}")
+        video_placeholder.error(t('❌ Error during liveness detection: {e}', e=e))
         logger.error(f"Liveness detection error: {e}", exc_info=True)
         # Even on error, trigger rerun to keep camera alive if still active
         if st.session_state.camera_active:
@@ -583,26 +584,26 @@ def _update_status_display(
     
     if not enable_challenges:
         if blink_requirement_met:
-            placeholder.success(f"✅ Blink requirement met: {detector.blink_count}")
+            placeholder.success(t('✅ Blink requirement met: {blink_count}', blink_count=detector.blink_count))
         else:
-            placeholder.info(f"👁️ Monitoring blinks... Detected: {detector.blink_count}")
+            placeholder.info(t('👁️ Monitoring blinks... Detected: {blink_count}', blink_count=detector.blink_count))
     else:
         # Both requirements needed for overall LIVE status
         if blink_requirement_met and challenge_requirement_met:
-            placeholder.success("✅ BOTH requirements met - Test will complete!")
+            placeholder.success(t("✅ BOTH requirements met - Test will complete!"))
         elif detector.challenge_state == ChallengeState.COMPLETED and not blink_requirement_met:
             # Critical: Challenge done but blinks missing - NOT LIVE
-            placeholder.warning(f"⚠️ Head challenge completed — waiting for {min_blinks - detector.blink_count} more blink(s)")
+            placeholder.warning(t('⚠️ Head challenge completed — waiting for {value} more blink(s)', value=min_blinks - detector.blink_count))
         elif detector.challenge_state == ChallengeState.ACTIVE:
             if blink_requirement_met:
-                placeholder.info("🎯 Blink requirement completed — complete the head challenge")
+                placeholder.info(t("🎯 Blink requirement completed — complete the head challenge"))
             else:
-                placeholder.info("🎯 Performing active challenge and monitoring blinks...")
+                placeholder.info(t("🎯 Performing active challenge and monitoring blinks..."))
         elif detector.challenge_state == ChallengeState.INACTIVE:
             if blink_requirement_met:
-                placeholder.info("⏳ Blink requirement completed — waiting for challenge to start")
+                placeholder.info(t("⏳ Blink requirement completed — waiting for challenge to start"))
             else:
-                placeholder.info("⏳ Monitoring for blinks and challenge...")
+                placeholder.info(t("⏳ Monitoring for blinks and challenge..."))
 
 
 def _update_metrics_display(
@@ -615,15 +616,15 @@ def _update_metrics_display(
     col1, col2, col3 = placeholder.columns(3)
     
     with col1:
-        st.metric("Blinks Detected", detector.blink_count)
+        st.metric(t("Blinks Detected"), detector.blink_count)
     
     with col2:
         ear_value = f"{ear:.3f}" if ear is not None else "N/A"
-        st.metric("Eye Aspect Ratio", ear_value)
+        st.metric(t("Eye Aspect Ratio"), ear_value)
     
     with col3:
         eye_state = detector.eye_state.value.upper()
-        st.metric("Eye State", eye_state)
+        st.metric(t("Eye State"), eye_state)
 
 
 def _update_challenge_display(
@@ -634,16 +635,16 @@ def _update_challenge_display(
     progress = detector.get_challenge_progress()
     
     with placeholder.container():
-        st.markdown("### 🎯 Challenge Progress")
+        st.markdown(t("### 🎯 Challenge Progress"))
         
         col1, col2 = st.columns(2)
         
         with col1:
-            st.markdown(f"**Challenge:** {progress['challenge_type'].replace('_', ' ').title()}")
-            st.markdown(f"**State:** {progress['challenge_state'].title()}")
+            st.markdown(t('**Challenge:** {title}', title=progress['challenge_type'].replace('_', ' ').title()))
+            st.markdown(t('**State:** {title}', title=progress['challenge_state'].title()))
         
         with col2:
-            st.markdown(f"**Frames Held:** {progress['frames_held']} / {progress['frames_required']}")
+            st.markdown(t('**Frames Held:** {frames_held} / {frames_required}', frames_held=progress['frames_held'], frames_required=progress['frames_required']))
         
         # Progress bar
         st.progress(progress['progress_percent'])
@@ -662,20 +663,20 @@ def _update_requirements_display(
                                 detector.challenge_state == ChallengeState.COMPLETED)
     
     with placeholder.container():
-        st.markdown("### ✓ Requirements Status")
+        st.markdown(t("### ✓ Requirements Status"))
         
         col1, col2 = st.columns(2)
         
         with col1:
             if blink_requirement_met:
-                st.success(f"✅ Blinks: {detector.blink_count} / {min_blinks}")
+                st.success(t('✅ Blinks: {blink_count} / {min_blinks}', blink_count=detector.blink_count, min_blinks=min_blinks))
             else:
-                st.warning(f"⏳ Blinks: {detector.blink_count} / {min_blinks}")
+                st.warning(t('⏳ Blinks: {blink_count} / {min_blinks}', blink_count=detector.blink_count, min_blinks=min_blinks))
         
         with col2:
             if not enable_challenges or not require_challenge:
-                st.info("Challenge: Disabled")
+                st.info(t("Challenge: Disabled"))
             elif challenge_requirement_met:
-                st.success("✅ Challenge: Completed")
+                st.success(t("✅ Challenge: Completed"))
             else:
-                st.warning("⏳ Challenge: Pending")
+                st.warning(t("⏳ Challenge: Pending"))
